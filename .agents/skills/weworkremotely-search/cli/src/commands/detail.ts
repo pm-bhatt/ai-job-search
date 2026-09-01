@@ -29,7 +29,7 @@ export async function runDetail(opts: DetailOpts): Promise<number> {
     if (opts.format === "plain") {
       const lines = [
         job.title,
-        `${job.company || "—"} · ${job.category || "—"} · ${job.type || "—"} · ${job.region || "—"}`,
+        `${job.company || "—"} · ${job.category || "—"} · ${job.type || "—"} · ${job.location || "—"}`,
         "",
         job.description || "(no description)",
         "",

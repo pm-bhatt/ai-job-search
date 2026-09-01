@@ -164,6 +164,7 @@ For each new job, do a rapid fit check (NOT the full evaluation from `04-job-eva
       "fit": "high/medium/low",
       "status": "new/skipped/ranked/expired",
       "portal": "<source portal skill, e.g. jobindex-search>",
+      "source": "cli/websearch",
       "posting_cache": "job_scraper/postings/<sha1>.md",
       "posting_fetch_date": "YYYY-MM-DD"
     }
@@ -173,11 +174,13 @@ For each new job, do a rapid fit check (NOT the full evaluation from `04-job-eva
 
 The `portal` field records which CLI skill produced the job (results are already tagged per portal in Step 1b - persist that tag here). Entries written before this field existed lack it; the health check (Step 4.75) attributes those by matching the URL's domain against each portal's base URL, so do not backfill.
 
+The `source` field records which mechanism produced the entry: `cli` for Step 1b portal-CLI output, `websearch` for the Step 1c fallback. This is what keeps a ghost-job report diagnosable after the run's summary is gone: a stored entry whose URL later resolves to nothing (or to a different job) reads very differently depending on whether it came from live CLI output or from a search index that can be weeks stale - and a presented job with no entry here at all points at fabrication, which Rule 1 forbids. Entries written before this field existed lack it; never backfill it - the mechanism was not recorded.
+
 `posting_cache` and `posting_fetch_date` record the cached posting body from Step 2: the sidecar path `store` printed, and the date it was fetched. Write both for any job whose body was cached this run. Every command that needs a posting body writes them the same way when it fetches one — see `.claude/skills/job-application-assistant/09-web-research.md` → **Obtaining a posting body**.
 
 **`posting_fetch_date` is a NON-AUTHORITATIVE mirror, written for display only** (so a tracker view can show "cached 3 days ago" across many entries without opening every sidecar). The authoritative fetch date is the `fetch_date` header inside the sidecar itself, which is what the broker reads and computes staleness from; `get` never opens `seen_jobs.json` at all. **No command may branch on the mirror to decide freshness** — always call `fetch_posting.py get` and branch on the exit code (`0` fresh / `10` miss / `11` stale). A sidecar can be re-stamped, hand-edited, copied or deleted without `seen_jobs.json` being rewritten, so the mirror can and will drift. **When the two disagree, the sidecar wins** — the mirror is stale, not the cache. Being unreadable for freshness decisions is exactly what makes the field safe to denormalize; a wrong or missing `posting_fetch_date` is cosmetic by construction and never an error.
 
-`/rank` extends this schema additively: ranked entries also carry `rank_score` (0–100 overall score), `rank_verdict` (fit band, e.g. "strong fit"), `rank_date` (ISO date of ranking), and `strengths`/`gaps` (1-3 verbatim bullets each, copied from the scoring agent's findings). The `status` field is set to `"ranked"`. Do not drop any of these fields when re-writing entries. Entries ranked before `strengths`/`gaps` existed simply lack them; readers tolerate their absence and never backfill by guessing.
+`/rank` extends this schema additively: ranked entries also carry `rank_score` (0–100 overall score), `rank_verdict` (fit band, e.g. "strong fit"), `rank_date` (ISO date of ranking), the veto fields `location_verdict` and `language_gate` (both PASS/FAIL/FLAG) with `language_note` (the quoted requirement explaining a non-PASS), and `strengths`/`gaps` (1-3 verbatim bullets each, copied from the scoring agent's findings). The `status` field is set to `"ranked"`. Do not drop any of these fields when re-writing entries. Entries ranked before `strengths`/`gaps` existed simply lack them; readers tolerate their absence and never backfill by guessing. Entries ranked before the verdict rename may carry a legacy PASS/FAIL/FLAG string in `location` - read that as the verdict when `location_verdict` is absent; in fresh entries `location` is always a place, never a verdict.
 
 `deadline` is a base field rather than a `/rank` extension: Step 2's detail fetch already extracts the application deadline, so it is written when the job is first seen and refreshed by `/rank` Step 4 when a scoring agent returns a different value. `null` means the posting states no deadline; a missing key means the entry predates this field - **never infer a deadline** from either, and never backfill by guessing.
 

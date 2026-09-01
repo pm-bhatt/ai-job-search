@@ -62,7 +62,7 @@ export interface JobCard {
   company: string | null
   category: string | null
   type: string | null
-  region: string | null
+  location: string | null
   date: string | null
   url: string
 }
@@ -129,7 +129,7 @@ export function parseItems(xml: string): { chunk: string; card: JobCard }[] {
         company,
         category: tag(chunk, "category"),
         type: tag(chunk, "type"),
-        region: tag(chunk, "region"),
+        location: tag(chunk, "region"),
         date: tag(chunk, "pubDate"),
         url,
       },
