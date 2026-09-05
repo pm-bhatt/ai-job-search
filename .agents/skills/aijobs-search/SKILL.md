@@ -1,6 +1,7 @@
 ---
 name: aijobs-search
 version: 1.0.0
+enabled: false  # BROKEN 2026-09-05: aijobs.net now redirects to foorilla.com/hiring and the regex parser finds no job cards, so every query returns 0 results with exit 0 (site moved; needs a re-target, not a selector tweak)
 description: >
   Search aijobs.net — a curated global job board for AI, data science, machine
   learning, data engineering, and analytics roles worldwide (with salary bands).

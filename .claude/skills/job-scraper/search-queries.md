@@ -14,11 +14,11 @@ The `site:` query templates in this file are the **WebSearch fallback**, for por
 - `linkedin-search` (location strings: `Remote`, `India`, `United Kingdom`, `Ahmedabad`)
 - `freehire-search` (tech-first aggregator across ~50 ATS platforms; best for UK/EU/US remote roles)
 - `company-pages-search` (registry in `company_pages.json` at the repo root, seeded 2026-09-05 with fintech/banking, manufacturing and IT-product companies and tracked in git at Pratik's request; one request per company per run, so prune entries you stop caring about)
-- India tech boards: `hirist-search`, `instahyre-search`, `cutshort-search`, `iimjobs-search`, `protocoljobs-search`, `randstad-india-search`
+- India tech boards: `hirist-search`, `instahyre-search`, `cutshort-search`, `iimjobs-search`, `protocoljobs-search` (listing-only since 2026-09-05: results carry `url: null` because the API dropped apply links; find the posting on the company's careers page), `randstad-india-search`
 - Remote boards: `remoteok-search`, `weworkremotely-search`, `himalayas-search`, `otta-search`
-- Startup and AI boards: `ycombinator-search`, `aijobs-search` (AI-identity and agentic-AI roles only)
+- Startup board: `ycombinator-search`
 
-**Disabled:** `apna-search` and `foundit-search` (marked broken 2026-08-17; blue-collar and detail-only boards respectively), and the four Danish demo portals (`jobindex`, `jobnet`, `jobbank`, `jobdanmark`), which stay `enabled: false` because this profile does not target Denmark.
+**Disabled:** `apna-search` and `foundit-search` (marked broken 2026-08-17; blue-collar and detail-only boards respectively), `aijobs-search` (marked broken 2026-09-05: aijobs.net redirects to foorilla.com and the parser returns nothing), and the four Danish demo portals (`jobindex`, `jobnet`, `jobbank`, `jobdanmark`), which stay `enabled: false` because this profile does not target Denmark.
 
 **Language scope:** queries are English-only by design. Identity-engineering postings in India, the UK, the EU and the US are written in English; Hindi and Gujarati stay declared in the CLAUDE.md Languages table for the Language Gate but generate no query variants. A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded. See `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule.
 
@@ -33,7 +33,7 @@ Primary (CLI-backed):
 - **hirist.tech**, **instahyre.com**, **cutshort.io**, **iimjobs.com**, **protocoljobs.ai**, **randstad.in** - India tech boards with CLIs
 - **remoteok.com**, **weworkremotely.com**, **himalayas.app**, **welcometothejungle.com** (Otta) - remote boards with CLIs
 - **freehire.me** - multi-ATS aggregator for UK/EU/US tech roles
-- **workatastartup.com**, **aijobs.net** - startup and AI boards with CLIs
+- **workatastartup.com** - startup board with a CLI (aijobs.net moved to foorilla.com; its CLI is disabled until re-targeted)
 
 Secondary (WebSearch fallback, no CLI):
 - **naukri.com** - India's largest general job board; `site:` queries only
@@ -119,7 +119,6 @@ Keywords: non-human identity, workload identity, machine identity, agentic AI, M
 site:linkedin.com/jobs "non-human identity" Remote
 site:linkedin.com/jobs "Forward Deployed Engineer" identity
 site:linkedin.com/jobs "AI engineer" "identity" Okta Remote
-aijobs.net: identity OR IAM OR "security" (via aijobs-search)
 ```
 
 ### Priority 4: Broader security, platform and consulting (wider net)

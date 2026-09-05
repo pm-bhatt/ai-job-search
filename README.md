@@ -46,7 +46,7 @@ LIVE_PORTAL_TESTS=1 bun test
 
 | Working | Broken (disabled) |
 |---|---|
-| `iimjobs-search` (50 results), `hirist-search` (50), `instahyre-search` (35), `cutshort-search` (20), `aijobs-search` (50), `randstad-india-search`, `protocoljobs-search` | `apna-search` — apna.co responds but the parser finds no listings (`PARSE_FAILED`); markup drift, needs a parser rewrite |
+| `iimjobs-search` (50 results), `hirist-search` (50), `instahyre-search` (35), `cutshort-search` (20), `randstad-india-search`, `protocoljobs-search` (listing-only since 2026-09-05: the API stopped returning apply URLs, so every result carries `url: null` and postings must be opened via the company's own careers page) | `apna-search` — apna.co responds but the parser finds no listings (`PARSE_FAILED`); markup drift, needs a parser rewrite. `aijobs-search` — aijobs.net redirects to foorilla.com/hiring (2026-09-05); the parser returns 0 results for every query, needs a re-target |
 | `himalayas-search`, `remoteok-search`, `weworkremotely-search`, `ycombinator-search`, `otta-search` (30), `company-pages-search` | `foundit-search` — job pages 403 the honest User-Agent while the sitemap 200s, and detail is the skill's only function |
 
 The two broken ones stay installed with their tests, so re-enabling is one line in their `SKILL.md` once fixed. Neither is a config problem. Note `otta-search` runs on Welcome to the Jungle and skews European, so its results may need location filtering for an India search.
