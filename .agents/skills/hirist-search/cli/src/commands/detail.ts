@@ -13,7 +13,7 @@ interface DetailResponse {
 function normalizeId(input: string): string | null {
   const bare = input.match(/^\d{4,}$/)
   if (bare) return input
-  const url = input.match(/-(\d{4,})(?:\?|#|$)/) || input.match(/\/(\d{4,})(?:\?|#|$)/)
+  const url = input.match(/-(\d{4,})(?:[/?#]|$)/) || input.match(/\/(\d{4,})(?:[/?#]|$)/)
   if (url) return url[1]
   return null
 }

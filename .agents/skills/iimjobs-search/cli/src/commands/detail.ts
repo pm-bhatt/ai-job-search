@@ -15,7 +15,7 @@ export interface DetailOpts {
 function normalizeId(input: string): string | null {
   const bare = input.match(/^\d{5,}$/)
   if (bare) return input
-  const url = input.match(/-(\d{5,})(?:\?|#|$)/) || input.match(/\/(\d{5,})(?:\?|#|$)/)
+  const url = input.match(/-(\d{5,})(?:[/?#]|$)/) || input.match(/\/(\d{5,})(?:[/?#]|$)/)
   if (url) return url[1]
   return null
 }
