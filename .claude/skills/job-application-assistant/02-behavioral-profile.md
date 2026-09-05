@@ -23,6 +23,7 @@ Self-described (2026-09-02), not a scored instrument. If PI, DISC, Myers-Briggs 
 | Collaboration | Flexible | Team lead (3 at Tide, 6 at TCS) or individual contributor, both fine |
 | Communication | Polite, evidence-led | Polite by his own description; metrics, leadership reporting, exam authoring and public speaking in the record |
 | Tolerance for poor culture | Low | Bossy culture and bad behaviour are deal-breakers, not friction |
+| Delivery ownership | High | Finds it hard to switch off while something is pending; ownership runs through to delivery (self-declared weakness) |
 
 ## Strongest Behaviors
 - **Build fast, fail fast:** stated preference, and visible in Okta Genie going from a custom-built Google Chat bridge to production with a 70% ticket-volume reduction measured within 30 days of launch.
@@ -39,12 +40,14 @@ Self-described (2026-09-02), not a scored instrument. If PI, DISC, Myers-Briggs 
 - Team lead or individual contributor, both fine; small specialist teams when leading (3 at Tide, 6 at TCS).
 - Greenfield or transformation scope (new Okta tenant, IdP migration, AD decommissioning) rather than steady-state administration or generic support.
 - Room to automate and ship tooling, including AI-assisted engineering (Claude Code, MCP, Vertex AI).
+- Long-term direction (stated 2026-09-05): part of a team building an innovative product that is unique for its users and helps enterprises, in a supporting role rather than a title-driven one.
 
 ## Growth Areas (frame positively in applications)
 From the master profile's honest gaps list:
 - **Pre-sales / quota-carrying experience:** frame as consulting-grade due diligence and solution architecture at TCS, moving toward customer-facing engineering rather than starting from zero.
 - **Executive-level portfolio ownership:** leadership presentations and weekly leadership reporting are established; CISO/board ownership is the next step, not a current claim.
 - **Adjacent tooling not yet hands-on:** PAM (CyberArk), policy engines (OPA, Cedar, OpenFGA), Auth0, SailPoint in production. Frame as adjacent to current zero-trust and IGA work; never claim hands-on.
+- **Switching off while a delivery is pending (self-declared 2026-09-05):** finds it hard to stop thinking about work until the thing is delivered. Frame as ownership through to delivery, paired with a real mitigation (written plan, visible status, timeboxing) once Pratik confirms which one he actually uses; see `07-interview-prep.md`.
 
 ## Mapping to Job Posting Language
 

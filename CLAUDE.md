@@ -28,7 +28,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Identity
 - **Name:** Pratik Bhatt
-- **Location:** Gandhinagar, Gujarat, India (fully remote, serves UK/EU clients on their hours; no commute constraint; onsite roles outside India need visa sponsorship)
+- **Location:** Gandhinagar, Gujarat, India (fully remote, serves UK/EU clients on their hours; onsite only for an initial 2-3 months, then full remote; travel up to 10% per month; onsite roles outside India need visa sponsorship)
 - **Working window:** 09:00-24:00 IST (03:30-18:30 UTC): covers Europe and the Middle East fully and most of the UK day; Japan and Australia hours possible with an early start; pure US shifts only for very high pay
 - **Contact:** bhattpratik@live.com (canonical, no exceptions) · +91 99790 87281 · linkedin.com/in/bhattpratikm · github.com/pm-bhatt · credly.com/users/bhattpratik
 - **Languages:**
@@ -99,7 +99,7 @@ No formal assessment on file. Self-described preferences recorded 2026-09-02; ar
 - **Communication style:** polite; evidence-led in writing (metrics ledger, leadership reporting, exam authoring, public speaking)
 - **Team or IC:** equally happy leading a small team (3 at Tide, 6 at TCS) or delivering as an individual contributor
 - **Strengths:** end-to-end ownership of identity estates, migration sequencing at scale, mentoring engineers (Microsoft Certified Trainer 2022-2024)
-- **Growth areas:** no formal pre-sales or quota-carrying tenure; executive-level portfolio ownership (leadership presentations yes, CISO/board ownership no); PAM tooling and policy engines (OPA, Cedar, OpenFGA) not yet hands-on
+- **Growth areas:** no formal pre-sales or quota-carrying tenure; executive-level portfolio ownership (leadership presentations yes, CISO/board ownership no); PAM tooling and policy engines (OPA, Cedar, OpenFGA) not yet hands-on; self-declared: finds it hard to stop thinking about work while a delivery is pending
 - **Thrives in:** remote delivery embedded in UK/EU enterprise teams with end-to-end ownership and autonomy
 - **Drained by:** micromanagement, bossy culture, bad behaviour
 
@@ -107,6 +107,7 @@ No formal assessment on file. Self-described preferences recorded 2026-09-02; ar
 - Architecting IAM and IAM + AI solutions (stated 2026-09-02): production agentic AI for identity operations with keyless workload identity
 - Greenfield identity platforms at scale and complex IdP migrations (Okta and Entra ID, both directions)
 - Identity governance that pays for itself (licence optimisation, JML automation)
+- Five-year direction (stated 2026-09-05): part of a team, in a supporting role, building an innovative product that is unique for its users and helps enterprises
 - Avoid: generic support roles, and pure US shifts unless the pay is very high
 
 ### Target Sectors
@@ -125,7 +126,7 @@ Stated 2026-09-05: fintech, finance and banking; manufacturing; IT product compa
 - Micromanagement, bossy culture or bad behaviour (research reviews before applying)
 - Any document using the title "Director", or listing pending or planned work as an achievement
 - **Compensation:** minimum INR 65 lakh (6.5 million INR) fixed CTC, no variable component, matching current salary; can go down to INR 55 lakh only for an exciting role that is remote on non-US hours. Convert foreign-currency ranges at the current rate and compare fixed pay only
-- Travel availability and relocation within India: still not recorded
+- Travel: up to 10% per month is fine. Onsite or relocation anywhere: an initial 2-3 months onsite is fine, then full remote is required
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

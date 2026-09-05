@@ -40,8 +40,8 @@ framework_version: 1.1.1
 - **Working pattern:** Remote; serves UK/EU clients on their hours.
 - **Working window:** 09:00-24:00 IST (03:30-18:30 UTC). Covers Europe and the Middle East fully and, in Pratik's words, half the UK day; Japan and Australia hours possible with an early start; pure US shifts only for very high pay.
 - **Compensation baseline:** minimum INR 65 lakh (6.5 million INR) fixed CTC, no variable component, matching current salary. Can go down to INR 55 lakh only for an exciting role that is remote on non-US hours. Compare foreign-currency offers on fixed pay at the current exchange rate.
-- **Work authorisation:** India: yes. Outside India: **requires sponsorship**. Always state plainly when a posting asks. Travel availability not stated.
-- **Constraints:** Remote from India serving UK/EU is the ideal (US only on the hours and pay conditions above). Relocation or onsite outside India requires sponsorship; Sweden-remote and intermediary-based engagements are of interest. No daily-commute constraint recorded. No generic support roles.
+- **Work authorisation:** India: yes. Outside India: **requires sponsorship**. Always state plainly when a posting asks. Travel: up to 10% per month (stated 2026-09-05).
+- **Constraints:** Remote from India serving UK/EU is the ideal (US only on the hours and pay conditions above). Relocation or onsite outside India requires sponsorship; Sweden-remote and intermediary-based engagements are of interest. Onsite or relocation anywhere: can be onsite for an initial 2-3 months, then needs full remote (stated 2026-09-05). Travel up to 10% per month. No daily-commute constraint recorded. No generic support roles.
 - **LinkedIn headline (verbatim, 2026-09):** Identity & Access Management (IAM) Architect — Okta & Microsoft Entra ID | 15+ yrs | Greenfield Okta, AD decommissioning & IGA | Building production agentic AI for identity ops (Vertex AI, Gemini, MCP) | Okta SME
 - **CV language:** English
 
@@ -259,13 +259,14 @@ Source: Credly, verified 2026-09-02.
 - **Engagement types:** full-time, contract, fractional.
 - **Target domains (stated 2026-09-05):** fintech, finance and banking; manufacturing and industrials; IT product companies, including identity and security vendors. The company watchlist for `company-pages-search` is `company_pages.json` at the repo root (tracked in git at Pratik's request).
 - **Work preferences (stated 2026-09-02):** architecting IAM or IAM + AI solutions; build-fast-fail-fast environments where thinking differently is welcomed; team lead or individual contributor both fine; polite communication style. Avoid generic support roles and pure US shifts (unless pay is very high). Micromanagement, bossy culture and bad behaviour are deal-breakers.
+- **Career direction (stated 2026-09-05):** in five years, part of a team, in a supporting role, building an innovative product that is unique for the people who use it and helps enterprises.
 - **Strongest differentiators:** greenfield Okta at scale · Okta ↔ Entra migrations both directions · production agentic AI for IAM with keyless workload identity · Okta SME/exam author · Google Workspace ↔ Okta integration.
 - **Current context:** OVO has been acquired by E.ON and the merger is starting; no visibility on the role's future, which is the reason for moving on. Usable as an interview answer (see `07-interview-prep.md`), never on a CV.
 
 ## Known Gaps (the honest list)
 
 Never paper over these; carry them into fit tables as Developing/Gap.
-- Work authorisation outside India requires sponsorship; travel availability not stated.
+- Work authorisation outside India requires sponsorship; travel up to 10% per month; onsite only for an initial 2-3 months, then full remote.
 - No formal pre-sales / quota-carrying SE tenure (TCS due diligence is the nearest evidence).
 - No Auth0 hands-on. No NetSuite hands-on. No CyberArk / dedicated PAM tool.
 - SailPoint: design exposure only, not hands-on production.
@@ -297,12 +298,11 @@ Ideas, in-progress builds or pending submissions. Not on a CV until Pratik confi
 
 ## References
 - Arvind Thakor, IAM Consultant, Tata Consultancy Services, +91-9662526251, arvind.thakor@gmail.com (recorded 2026-09-02, email added 2026-09-05)
-- Prasham Trivedi, +919586042488, prash2488@gmail.com (recorded 2026-09-05; title, company and relationship to Pratik not yet provided, ask before listing on an application)
+- Prasham Trivedi, Agentic Systems Engineer, Distinction Dev, +919586042488, prash2488@gmail.com (friend; recorded 2026-09-05)
 
 More references available upon request.
 
 ## Open Items
 - [ ] Okta Workflows Specialty and SC-300 renewals: Pratik expects both complete by end of September 2026 (stated 2026-09-05). From 1 October 2026, ask for the results, then update this table, CLAUDE.md and `cv/main_example.tex`, and restore the "triple certified" wording. Until confirmed, both stay listed as expired with renewal pending.
-- [ ] References: one referee recorded; add the others when Pratik provides them.
+- [ ] References: two referees recorded (Arvind Thakor, Prasham Trivedi); add more if Pratik provides them.
 - [ ] Target companies: `company_pages.json` seeded 2026-09-05 across the three target domains; prune or extend as the search evolves.
-- [ ] Travel availability and relocation within India: not yet stated.

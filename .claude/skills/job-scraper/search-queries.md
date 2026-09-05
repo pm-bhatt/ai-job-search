@@ -146,7 +146,7 @@ Pratik is fully remote from Gandhinagar, Gujarat, India, already serving UK/EU c
 
 - **Ideal:** Remote (worldwide, or open to India-based engineers), remote for a UK, EU or Middle East employer or intermediary on their hours, Sweden-remote
 - **Acceptable:** Remote-in-India; hybrid or onsite in Ahmedabad or Gandhinagar; remote for a US employer on a US-morning overlap schedule; remote for a Japan or Australia employer with an early start
-- **Borderline (flag):** onsite or hybrid elsewhere in India (Bengaluru, Pune, Hyderabad, Mumbai, Delhi NCR), relocation within India not yet confirmed; onsite or hybrid abroad where the posting states sponsorship, of interest but flag it
+- **Borderline (flag):** onsite or hybrid roles anywhere, in India or abroad with sponsorship stated: acceptable only as an initial 2-3 months onsite followed by full remote (stated 2026-09-05), so flag them and check whether the employer allows that; roles needing up to 10% travel per month are fine
 - **Too far:** onsite or hybrid abroad with sponsorship silent or excluded; any posting requiring citizenship, permanent residency or a security clearance (Eligibility Gate fail)
 
 Postings that state "must be located in <country>" without a sponsorship note go to Too far unless the country is India.

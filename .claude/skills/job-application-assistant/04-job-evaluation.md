@@ -103,10 +103,10 @@ Does the role and company culture match the behavioral profile?
 **Candidate-specific (Pratik Bhatt, Gandhinagar, India, fully remote):**
 - Remote from India for a UK/EU/US employer (contractor or employee, any of those timezones): PASS
 - Remote-in-India, or hybrid/onsite in Ahmedabad or Gandhinagar: PASS
-- Onsite/hybrid elsewhere in India (Bengaluru, Pune, Hyderabad, Mumbai, Delhi NCR): FLAG, relocation within India not yet discussed with the user
-- Onsite/hybrid outside India with sponsorship stated ("we sponsor", "visa support"): FLAG and of interest, especially Sweden and intermediary-based engagements
+- Onsite/hybrid elsewhere in India (Bengaluru, Pune, Hyderabad, Mumbai, Delhi NCR): PASS only if the onsite period is an initial 2-3 months followed by full remote (stated 2026-09-05); permanently onsite or hybrid: FLAG
+- Onsite/hybrid outside India with sponsorship stated ("we sponsor", "visa support"): FLAG and of interest, especially Sweden and intermediary-based engagements; the same initial 2-3 months onsite then full remote pattern applies
 - Onsite/hybrid outside India, sponsorship silent or excluded: FAIL unless the user says otherwise
-- Frequent international travel: FLAG, availability not stated
+- Travel up to 10% per month: PASS; more than that: FLAG (stated 2026-09-05)
 - Working hours: Pratik's window is 09:00-24:00 IST (03:30-18:30 UTC). UK, Europe and Middle East hours: PASS. Japan or Australia hours: PASS with a note (early start is fine). Pure US shifts (US Pacific, or a full US Eastern day): FLAG, acceptable only if the pay is very high; partial US-East overlap that ends by 18:30 UTC is fine
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -123,6 +123,7 @@ Does this role advance career goals and contain tasks that energize?
 - Senior/Principal Identity Engineer or IAM Architect roles for UK/EU/US employers, remote from India or with sponsorship; full-time, contract or fractional
 - Establish agentic AI for identity operations as a core specialism (AI-identity, non-human identity, forward-deployed identity engineering) on top of the Okta and Entra ID track record
 - Keep Okta SME standing (five certifications, exam authoring) while broadening into Entra ID, IGA leadership and architecture-level ownership
+- Five-year direction (stated 2026-09-05): part of a team, in a supporting role, building an innovative product that is unique for its users and helps enterprises; when the rest is equal, score product-building environments above pure run-the-estate roles
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
 - Tasks that energize (stated 2026-09-02): architecting IAM and IAM + AI solutions; designing greenfield identity platforms, sequencing zero-disruption migrations, automating lifecycle and JML, building tooling and agentic AI assistants, presenting evidence to leadership, mentoring engineers
@@ -131,7 +132,7 @@ Does this role advance career goals and contain tasks that energize?
 
 **Life situation alignment:** Consider personal constraints:
 - **Security**: employed (Lognormal Analytics, embedded at OVO Energy) and actively moving on: OVO has been acquired by E.ON, the merger is starting, and there is no visibility on the role's future (interview answer, never a CV talking point). Compensation floor: INR 65 lakh (6.5 million INR) fixed CTC with no variable component, matching current pay; down to INR 55 lakh only for an exciting remote role on non-US hours
-- **Flexibility**: remote from Gandhinagar, India, working window 09:00-24:00 IST (UK, Europe and Middle East covered; Japan or Australia possible; pure US shifts only for very high pay); travel availability not stated; relocation within India not yet discussed
+- **Flexibility**: remote from Gandhinagar, India, working window 09:00-24:00 IST (UK, Europe and Middle East covered; Japan or Australia possible; pure US shifts only for very high pay); travel up to 10% per month; onsite anywhere only for an initial 2-3 months, then full remote
 - **Professional development**: renew Okta Workflows Specialty and SC-300 (exams September 2026); Okta Consultant, Administrator and Professional lapse January 2027; grow toward executive-level ownership and the AI-identity specialism
 
 ### 6. Salary Benchmark (Optional)

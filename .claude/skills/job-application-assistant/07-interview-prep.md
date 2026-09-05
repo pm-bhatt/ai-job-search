@@ -154,6 +154,9 @@ None completed yet. Each candidate below carries a documented result from the me
 ### "Do you need visa sponsorship?"
 > Plainly: work authorisation is for India; any onsite or employed role outside India requires sponsorship. Remote engagements from India, including through an intermediary, need none.
 
+### "Can you travel or relocate?"
+> Stated 2026-09-05: travel up to 10% per month is fine. Onsite or relocation, in India or abroad: an initial 2-3 months onsite works (onboarding, a project kick-off), after which the role needs to be fully remote. Onsite outside India still needs sponsorship for that period.
+
 ### "Is your Okta Workflows certification current?" / "Is SC-300 current?"
 > Workflows Specialty expired 20 Aug 2026 with the renewal exam scheduled for September 2026; SC-300 expired Aug 2023, renewal also September 2026. Never present either as active. Four other Okta certifications (Professional, Administrator, Consultant, Developer) are active.
 
@@ -161,10 +164,14 @@ None completed yet. Each candidate below carries a documented result from the me
 > Use the fixed wording: Senior Identity Engineer, embedded at OVO Energy; Apr 2025 to Jan 2026 as independent contractor via Sangyaa Consulting, Jan 2026 to present as employee of Lognormal Analytics, an engineering services vendor to OVO.
 
 ### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - aligned with the career goals in `04-job-evaluation.md`: architecture-level ownership of an identity platform, and agentic AI for identity operations as a recognised specialism.]
+> Pratik's words (2026-09-05): "in a team, as a supporter who wants to create an innovative product that is unique to people and helps enterprises." Suggested framing:
+> "In five years I want to be part of a team building an innovative product, something genuinely unique for the people who use it and that helps enterprises, and I see myself as the person who supports that team and that product rather than someone chasing a title. Given what I do today, that product most likely sits where identity meets agentic AI."
+> The last sentence is a suggested bridge to the role; keep it only where the role is about identity or AI.
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy; not recorded in the master profile.]
+> Pratik's words (2026-09-05): he cannot get rid of thoughts of work when something is pending to be delivered. Suggested framing:
+> "When something is pending delivery I find it hard to switch off; I keep turning it over outside working hours. The upside is that nothing I own gets forgotten, but I have had to be deliberate about it: I write the plan and the next action down and keep the status visible to the team, so the pending work lives in the plan rather than in my head."
+> The mitigation in the second sentence is a suggestion, not something Pratik has stated. Confirm what he actually does before using it, and never present a weakness without a mitigation.
 
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.
