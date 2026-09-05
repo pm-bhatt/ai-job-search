@@ -1,0 +1,2515 @@
+[
+  {
+    "name": "Adyen",
+    "careers_url": "https://careers.adyen.com/",
+    "ats": "greenhouse",
+    "ats_id": "adyen",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; Europe. Greenhouse board verified 2026-09-05 (231 live postings)."
+  },
+  {
+    "name": "bunq",
+    "careers_url": "https://www.bunq.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Klarna",
+    "careers_url": "https://www.klarna.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Mollie",
+    "careers_url": "https://jobs.mollie.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "N26",
+    "careers_url": "https://n26.com/en/careers",
+    "ats": "greenhouse",
+    "ats_id": "n26",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; Europe. Greenhouse board verified 2026-09-05 (62 live postings)."
+  },
+  {
+    "name": "Pleo",
+    "careers_url": "https://www.pleo.io/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Qonto",
+    "careers_url": "https://qonto.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Scalable Capital",
+    "careers_url": "https://de.scalable.capital/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SumUp",
+    "careers_url": "https://www.sumup.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "sumup",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; Europe. Greenhouse board verified 2026-09-05 (409 live postings)."
+  },
+  {
+    "name": "Trade Republic",
+    "careers_url": "https://traderepublic.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "traderepublic",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; Europe. Greenhouse board verified 2026-09-05 (1 live postings)."
+  },
+  {
+    "name": "Affirm",
+    "careers_url": "https://www.affirm.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "affirm",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (205 live postings)."
+  },
+  {
+    "name": "Airwallex",
+    "careers_url": "https://www.airwallex.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Binance",
+    "careers_url": "https://www.binance.com/en/careers",
+    "ats": "greenhouse",
+    "ats_id": "binance",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (9 live postings)."
+  },
+  {
+    "name": "Block",
+    "careers_url": "https://block.xyz/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Brex",
+    "careers_url": "https://www.brex.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "brex",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (282 live postings)."
+  },
+  {
+    "name": "Chime",
+    "careers_url": "https://careers.chime.com/",
+    "ats": "greenhouse",
+    "ats_id": "chime",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (65 live postings)."
+  },
+  {
+    "name": "Coinbase",
+    "careers_url": "https://www.coinbase.com/careers/positions",
+    "ats": "greenhouse",
+    "ats_id": "coinbase",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (192 live postings)."
+  },
+  {
+    "name": "Kraken",
+    "careers_url": "https://www.kraken.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page did not answer curl on 2026-09-05."
+  },
+  {
+    "name": "Marqeta",
+    "careers_url": "https://www.marqeta.com/company/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Mastercard",
+    "careers_url": "https://careers.mastercard.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Nium",
+    "careers_url": "https://www.nium.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Payoneer",
+    "careers_url": "https://www.payoneer.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "payoneer",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (124 live postings)."
+  },
+  {
+    "name": "Plaid",
+    "careers_url": "https://plaid.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Robinhood",
+    "careers_url": "https://careers.robinhood.com/",
+    "ats": "greenhouse",
+    "ats_id": "robinhood",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (128 live postings)."
+  },
+  {
+    "name": "Stripe",
+    "careers_url": "https://stripe.com/jobs/search",
+    "ats": "greenhouse",
+    "ats_id": "stripe",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; global. Greenhouse board verified 2026-09-05 (614 live postings)."
+  },
+  {
+    "name": "Visa",
+    "careers_url": "https://corporate.visa.com/en/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Cashfree Payments",
+    "careers_url": "https://www.cashfree.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "CRED",
+    "careers_url": "https://careers.cred.club/",
+    "ats": "lever",
+    "ats_id": "cred",
+    "locations_filter": [
+      "India",
+      "Remote",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Mumbai",
+      "Gurugram",
+      "Gurgaon",
+      "Noida",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "notes": "Domain: fintech; India. Lever board verified 2026-09-05 (14 live postings)."
+  },
+  {
+    "name": "Groww",
+    "careers_url": "https://groww.in/careers",
+    "ats": "greenhouse",
+    "ats_id": "groww",
+    "locations_filter": [
+      "India",
+      "Remote",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Mumbai",
+      "Gurugram",
+      "Gurgaon",
+      "Noida",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "notes": "Domain: fintech; India. Greenhouse board verified 2026-09-05 (7 live postings)."
+  },
+  {
+    "name": "Jupiter",
+    "careers_url": "https://jupiter.money/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Juspay",
+    "careers_url": "https://juspay.io/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Navi",
+    "careers_url": "https://navi.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Paytm",
+    "careers_url": "https://paytm.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "PayU",
+    "careers_url": "https://www.payu.in/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "PhonePe",
+    "careers_url": "https://www.phonepe.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Pine Labs",
+    "careers_url": "https://www.pinelabs.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Razorpay",
+    "careers_url": "https://razorpay.com/jobs/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Zerodha",
+    "careers_url": "https://zerodha.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Zeta",
+    "careers_url": "https://www.zeta.tech/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "10x Banking",
+    "careers_url": "https://www.10xbanking.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Checkout.com",
+    "careers_url": "https://www.checkout.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "GoCardless",
+    "careers_url": "https://gocardless.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "gocardless",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; UK. Greenhouse board verified 2026-09-05 (23 live postings)."
+  },
+  {
+    "name": "Monzo",
+    "careers_url": "https://monzo.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "monzo",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; UK. Greenhouse board verified 2026-09-05 (66 live postings)."
+  },
+  {
+    "name": "OakNorth",
+    "careers_url": "https://www.oaknorth.co.uk/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Paysafe",
+    "careers_url": "https://www.paysafe.com/en/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Rapyd",
+    "careers_url": "https://www.rapyd.net/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Revolut",
+    "careers_url": "https://www.revolut.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Starling Bank",
+    "careers_url": "https://www.starlingbank.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Thought Machine",
+    "careers_url": "https://www.thoughtmachine.net/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Tide",
+    "careers_url": "https://www.tide.co/careers/",
+    "ats": "greenhouse",
+    "ats_id": "tide",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; UK. Greenhouse board verified 2026-09-05 (85 live postings). Former employer (Jan 2022-Apr 2025); keep or prune."
+  },
+  {
+    "name": "Wise",
+    "careers_url": "https://www.wise.jobs/",
+    "ats": "greenhouse",
+    "ats_id": "wise",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: fintech; UK. Greenhouse board verified 2026-09-05 (22 live postings)."
+  },
+  {
+    "name": "Worldpay",
+    "careers_url": "https://jobs.smartrecruiters.com/Worldpay",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Zopa",
+    "careers_url": "https://www.zopa.com/about/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: fintech; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "ABN AMRO",
+    "careers_url": "https://www.abnamro.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 503 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "BBVA",
+    "careers_url": "https://careers.bbva.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "BNP Paribas",
+    "careers_url": "https://group.bnpparibas/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 403 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "Danske Bank",
+    "careers_url": "https://danskebank.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Deutsche Bank",
+    "careers_url": "https://careers.db.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ING",
+    "careers_url": "https://www.ing.jobs/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Nordea",
+    "careers_url": "https://www.nordea.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Rabobank",
+    "careers_url": "https://rabobank.jobs/en/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 403 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "Santander",
+    "careers_url": "https://www.santander.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SEB",
+    "careers_url": "https://sebgroup.com/career",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Societe Generale",
+    "careers_url": "https://careers.societegenerale.com/en",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Swedbank",
+    "careers_url": "https://www.swedbank.com/career.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "UBS",
+    "careers_url": "https://www.ubs.com/global/en/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "American Express",
+    "careers_url": "https://www.americanexpress.com/en-us/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Axis Bank",
+    "careers_url": "https://www.axisbank.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "HDFC Bank",
+    "careers_url": "https://www.hdfcbank.com/personal/about-us/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ICICI Bank",
+    "careers_url": "https://www.icicicareers.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "careers_url": "https://www.kotak.com/en/about-us/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "ADCB",
+    "careers_url": "https://www.adcb.com/en/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Middle East. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Al Rajhi Bank",
+    "careers_url": "https://www.alrajhibank.com.sa/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Middle East. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Emirates NBD",
+    "careers_url": "https://www.emiratesnbd.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Middle East. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 403 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "First Abu Dhabi Bank",
+    "careers_url": "https://www.bankfab.com/en-ae/about-fab/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Middle East. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Mashreq",
+    "careers_url": "https://www.mashreq.com/en/uae/about-us/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; Middle East. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Barclays",
+    "careers_url": "https://home.barclays/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "HSBC",
+    "careers_url": "https://www.hsbc.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Lloyds Banking Group",
+    "careers_url": "https://www.lloydsbankinggroup.com/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Nationwide Building Society",
+    "careers_url": "https://www.nationwide-jobs.co.uk/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "NatWest Group",
+    "careers_url": "https://jobs.natwestgroup.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Standard Chartered",
+    "careers_url": "https://www.sc.com/en/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: banking; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ABB",
+    "careers_url": "https://careers.abb/global/en",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Airbus",
+    "careers_url": "https://www.airbus.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ASML",
+    "careers_url": "https://www.asml.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Atlas Copco",
+    "careers_url": "https://www.atlascopcogroup.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Bosch",
+    "careers_url": "https://www.bosch.com/careers/",
+    "ats": "smartrecruiters",
+    "ats_id": "BoschGroup",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: manufacturing; Europe. SmartRecruiters company id verified 2026-09-05 (4813 live postings)."
+  },
+  {
+    "name": "Ericsson",
+    "careers_url": "https://www.ericsson.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Hitachi Energy",
+    "careers_url": "https://www.hitachienergy.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Nokia",
+    "careers_url": "https://www.nokia.com/about-us/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 403 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "Philips",
+    "careers_url": "https://www.careers.philips.com/global/en",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Sandvik",
+    "careers_url": "https://www.home.sandvik/en/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Scania",
+    "careers_url": "https://www.scania.com/group/en/home/career.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Schneider Electric",
+    "careers_url": "https://careers.se.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Siemens",
+    "careers_url": "https://www.siemens.com/global/en/company/jobs.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Siemens Energy",
+    "careers_url": "https://www.siemens-energy.com/global/en/home/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SKF",
+    "careers_url": "https://www.skf.com/group/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Vestas",
+    "careers_url": "https://www.vestas.com/en/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Volvo Group",
+    "careers_url": "https://www.volvogroup.com/en/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Cummins",
+    "careers_url": "https://www.cummins.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "GE Vernova",
+    "careers_url": "https://www.gevernova.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Honeywell",
+    "careers_url": "https://careers.honeywell.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Ather Energy",
+    "careers_url": "https://www.atherenergy.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Larsen & Toubro",
+    "careers_url": "https://www.larsentoubro.com/corporate/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Mahindra Group",
+    "careers_url": "https://www.mahindra.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Ola Electric",
+    "careers_url": "https://olaelectric.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Reliance Industries",
+    "careers_url": "https://careers.ril.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Tata Motors",
+    "careers_url": "https://www.tatamotors.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Tata Steel",
+    "careers_url": "https://www.tatasteel.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Dyson",
+    "careers_url": "https://careers.dyson.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Jaguar Land Rover",
+    "careers_url": "https://www.jaguarlandrovercareers.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "JCB",
+    "careers_url": "https://www.jcb.com/en-gb/about/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Rolls-Royce",
+    "careers_url": "https://careers.rolls-royce.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Unilever",
+    "careers_url": "https://careers.unilever.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: manufacturing; UK. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SAP",
+    "careers_url": "https://jobs.sap.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Adobe",
+    "careers_url": "https://careers.adobe.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Atlassian",
+    "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Autodesk",
+    "careers_url": "https://www.autodesk.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 403 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "Canva",
+    "careers_url": "https://www.canva.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Cisco",
+    "careers_url": "https://jobs.cisco.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Cloudflare",
+    "careers_url": "https://www.cloudflare.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "cloudflare",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (332 live postings)."
+  },
+  {
+    "name": "Confluent",
+    "careers_url": "https://www.confluent.io/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 429 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "CrowdStrike",
+    "careers_url": "https://www.crowdstrike.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Databricks",
+    "careers_url": "https://www.databricks.com/company/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Datadog",
+    "careers_url": "https://careers.datadoghq.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Dropbox",
+    "careers_url": "https://jobs.dropbox.com/",
+    "ats": "greenhouse",
+    "ats_id": "dropbox",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (42 live postings)."
+  },
+  {
+    "name": "Elastic",
+    "careers_url": "https://www.elastic.co/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Figma",
+    "careers_url": "https://www.figma.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "figma",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (157 live postings)."
+  },
+  {
+    "name": "GitHub",
+    "careers_url": "https://github.com/about/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "GitLab",
+    "careers_url": "https://about.gitlab.com/jobs/",
+    "ats": "greenhouse",
+    "ats_id": "gitlab",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (227 live postings)."
+  },
+  {
+    "name": "Google",
+    "careers_url": "https://www.google.com/about/careers/applications/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Grafana Labs",
+    "careers_url": "https://grafana.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "grafanalabs",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (131 live postings)."
+  },
+  {
+    "name": "HashiCorp",
+    "careers_url": "https://www.hashicorp.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 429 to curl on 2026-09-05 (bot filter, page likely fine in a browser)."
+  },
+  {
+    "name": "IBM",
+    "careers_url": "https://www.ibm.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Microsoft",
+    "careers_url": "https://careers.microsoft.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Miro",
+    "careers_url": "https://miro.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "monday.com",
+    "careers_url": "https://monday.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "MongoDB",
+    "careers_url": "https://www.mongodb.com/company/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Netskope",
+    "careers_url": "https://www.netskope.com/company/careers",
+    "ats": "greenhouse",
+    "ats_id": "netskope",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (138 live postings)."
+  },
+  {
+    "name": "Notion",
+    "careers_url": "https://www.notion.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Nutanix",
+    "careers_url": "https://www.nutanix.com/company/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Okta",
+    "careers_url": "https://www.okta.com/company/careers/",
+    "ats": "greenhouse",
+    "ats_id": "okta",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (313 live postings)."
+  },
+  {
+    "name": "Oracle",
+    "careers_url": "https://www.oracle.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "PagerDuty",
+    "careers_url": "https://careers.pagerduty.com/",
+    "ats": "greenhouse",
+    "ats_id": "pagerduty",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (43 live postings)."
+  },
+  {
+    "name": "Palo Alto Networks",
+    "careers_url": "https://jobs.paloaltonetworks.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Proofpoint",
+    "careers_url": "https://www.proofpoint.com/us/company/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Rapid7",
+    "careers_url": "https://careers.rapid7.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Red Hat",
+    "careers_url": "https://www.redhat.com/en/jobs",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Rubrik",
+    "careers_url": "https://www.rubrik.com/company/careers",
+    "ats": "greenhouse",
+    "ats_id": "rubrik",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (134 live postings)."
+  },
+  {
+    "name": "Salesforce",
+    "careers_url": "https://careers.salesforce.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SentinelOne",
+    "careers_url": "https://www.sentinelone.com/jobs/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Sentry",
+    "careers_url": "https://sentry.io/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ServiceNow",
+    "careers_url": "https://careers.servicenow.com/",
+    "ats": "smartrecruiters",
+    "ats_id": "ServiceNow",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. SmartRecruiters company id verified 2026-09-05 (612 live postings)."
+  },
+  {
+    "name": "Shopify",
+    "careers_url": "https://www.shopify.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Snowflake",
+    "careers_url": "https://careers.snowflake.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Snyk",
+    "careers_url": "https://snyk.io/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Tenable",
+    "careers_url": "https://careers.tenable.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Twilio",
+    "careers_url": "https://www.twilio.com/en-us/company/jobs",
+    "ats": "greenhouse",
+    "ats_id": "twilio",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (147 live postings)."
+  },
+  {
+    "name": "Vercel",
+    "careers_url": "https://vercel.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "vercel",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (86 live postings)."
+  },
+  {
+    "name": "Wiz",
+    "careers_url": "https://www.wiz.io/careers",
+    "ats": "greenhouse",
+    "ats_id": "wizinc",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (129 live postings)."
+  },
+  {
+    "name": "Workday",
+    "careers_url": "https://www.workday.com/en-us/company/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Zendesk",
+    "careers_url": "https://jobs.zendesk.com/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Zscaler",
+    "careers_url": "https://www.zscaler.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "zscaler",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product; global. Greenhouse board verified 2026-09-05 (361 live postings)."
+  },
+  {
+    "name": "BrowserStack",
+    "careers_url": "https://www.browserstack.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Chargebee",
+    "careers_url": "https://www.chargebee.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Druva",
+    "careers_url": "https://www.druva.com/company/careers/",
+    "ats": "greenhouse",
+    "ats_id": "druva",
+    "locations_filter": [
+      "India",
+      "Remote",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Mumbai",
+      "Gurugram",
+      "Gurgaon",
+      "Noida",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "notes": "Domain: IT product; India. Greenhouse board verified 2026-09-05 (44 live postings)."
+  },
+  {
+    "name": "Freshworks",
+    "careers_url": "https://www.freshworks.com/company/careers/",
+    "ats": "smartrecruiters",
+    "ats_id": "Freshworks",
+    "locations_filter": [
+      "India",
+      "Remote",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Mumbai",
+      "Gurugram",
+      "Gurgaon",
+      "Noida",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "notes": "Domain: IT product; India. SmartRecruiters company id verified 2026-09-05 (149 live postings)."
+  },
+  {
+    "name": "Icertis",
+    "careers_url": "https://www.icertis.com/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Innovaccer",
+    "careers_url": "https://innovaccer.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Postman",
+    "careers_url": "https://www.postman.com/company/careers/",
+    "ats": "greenhouse",
+    "ats_id": "postman",
+    "locations_filter": [
+      "India",
+      "Remote",
+      "Bengaluru",
+      "Bangalore",
+      "Pune",
+      "Hyderabad",
+      "Mumbai",
+      "Gurugram",
+      "Gurgaon",
+      "Noida",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "notes": "Domain: IT product; India. Greenhouse board verified 2026-09-05 (63 live postings)."
+  },
+  {
+    "name": "Sprinklr",
+    "careers_url": "https://www.sprinklr.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Whatfix",
+    "careers_url": "https://whatfix.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Zoho",
+    "careers_url": "https://www.zoho.com/careers.html",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product; India. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Curity",
+    "careers_url": "https://curity.io/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Omada",
+    "careers_url": "https://omadaidentity.com/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Signicat",
+    "careers_url": "https://www.signicat.com/about/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); Europe. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "1Password",
+    "careers_url": "https://1password.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Aembit",
+    "careers_url": "https://aembit.io/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Astrix Security",
+    "careers_url": "https://astrix.security/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Beyond Identity",
+    "careers_url": "https://www.beyondidentity.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "beyondidentity",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (0 live postings). Board resolves but listed no postings; keep or prune."
+  },
+  {
+    "name": "BeyondTrust",
+    "careers_url": "https://www.beyondtrust.com/company/careers",
+    "ats": "greenhouse",
+    "ats_id": "beyondtrust",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (61 live postings)."
+  },
+  {
+    "name": "Britive",
+    "careers_url": "https://www.britive.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "britive",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (15 live postings)."
+  },
+  {
+    "name": "Cerbos",
+    "careers_url": "https://www.cerbos.dev/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "ConductorOne",
+    "careers_url": "https://www.conductorone.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "CyberArk",
+    "careers_url": "https://www.cyberark.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Delinea",
+    "careers_url": "https://delinea.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05 (corrected URL)."
+  },
+  {
+    "name": "Descope",
+    "careers_url": "https://www.descope.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "descope",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (9 live postings)."
+  },
+  {
+    "name": "Entro Security",
+    "careers_url": "https://entro.security/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Frontegg",
+    "careers_url": "https://frontegg.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "JumpCloud",
+    "careers_url": "https://jumpcloud.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Oasis Security",
+    "careers_url": "https://www.oasis.security/careers",
+    "ats": "greenhouse",
+    "ats_id": "oasissecurity",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (3 live postings)."
+  },
+  {
+    "name": "One Identity",
+    "careers_url": "https://www.oneidentity.com/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 202 on 2026-09-05."
+  },
+  {
+    "name": "Permit.io",
+    "careers_url": "https://www.permit.io/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Ping Identity",
+    "careers_url": "https://www.pingidentity.com/en/company/careers.html",
+    "ats": "greenhouse",
+    "ats_id": "pingidentity",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (77 live postings)."
+  },
+  {
+    "name": "SailPoint",
+    "careers_url": "https://www.sailpoint.com/company/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Saviynt",
+    "careers_url": "https://saviynt.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "SGNL",
+    "careers_url": "https://sgnl.ai/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Silverfort",
+    "careers_url": "https://www.silverfort.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Strata Identity",
+    "careers_url": "https://www.strata.io/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Stytch",
+    "careers_url": "https://stytch.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Tailscale",
+    "careers_url": "https://tailscale.com/careers",
+    "ats": "greenhouse",
+    "ats_id": "tailscale",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (60 live postings)."
+  },
+  {
+    "name": "Teleport",
+    "careers_url": "https://goteleport.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Twingate",
+    "careers_url": "https://www.twingate.com/careers",
+    "ats": "lever",
+    "ats_id": "twingate",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Lever board verified 2026-09-05 (2 live postings)."
+  },
+  {
+    "name": "Veza",
+    "careers_url": "https://veza.com/careers/",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "WorkOS",
+    "careers_url": "https://workos.com/careers",
+    "ats": "generic",
+    "ats_id": "",
+    "locations_filter": [],
+    "notes": "Domain: IT product (identity and security vendor); global. No public ATS API found; generic scrape is shallow, WebFetch the careers URL instead. careers page returned HTTP 200 on 2026-09-05."
+  },
+  {
+    "name": "Yubico",
+    "careers_url": "https://www.yubico.com/careers/",
+    "ats": "greenhouse",
+    "ats_id": "yubico",
+    "locations_filter": [
+      "Remote",
+      "India",
+      "United Kingdom",
+      "London",
+      "Europe",
+      "EMEA",
+      "Netherlands",
+      "Amsterdam",
+      "Germany",
+      "Berlin",
+      "Ireland",
+      "Dublin",
+      "Sweden",
+      "Stockholm",
+      "Denmark",
+      "Copenhagen",
+      "Poland",
+      "Dubai",
+      "United Arab Emirates"
+    ],
+    "notes": "Domain: IT product (identity and security vendor); global. Greenhouse board verified 2026-09-05 (22 live postings)."
+  }
+]

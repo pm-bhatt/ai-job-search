@@ -30,6 +30,8 @@ If the candidate's permit also constrains *hours* or *start date* (a student vis
 
 A role that fails this gate is not scored and not drafted. Everything below applies only to roles that pass it.
 
+**Candidate-specific (Pratik Bhatt):** Indian citizen with work authorisation in India only; every role outside India requires sponsorship. A posting outside India that names citizenship or permanent residency, a security clearance, or "must already have the right to work in <country>" is a **FAIL**. A posting silent on sponsorship is **PROCEED, unverified**: check the employer's careers page for a sponsorship statement before drafting, and state the sponsorship need plainly in the application whenever it asks. Remote-from-India engagements (employer or intermediary contracting an India-based engineer) need no sponsorship and pass.
+
 ## Language Gate — run before scoring
 
 This gate checks a posting's language requirements against what the candidate actually speaks. It is not one of the five Scoring Dimensions below - it runs before them, structured the same way as the Eligibility Gate above: read the posting, classify against profile data, and treat a hard mismatch as FAIL before scoring. Its verdict is tracked downstream: `/rank` records the result as `language_gate` (PASS/FAIL/FLAG) with a supporting `language_note`, persists both into `seen_jobs.json`, and treats a FAIL as a shortlist veto; `/scrape` surfaces the flag in its results table and carries a language-override rule for postings whose ad language differs from the role's working language. `/apply`'s language detection (Step 1, which extracts a posting's required language generically) feeds this same check.
@@ -60,9 +62,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Okta (administration, Workflows, APIs/SDKs, Event and Inline Hooks, Expression Language, Lifecycle Management), Microsoft Entra ID, Active Directory decommissioning, OAuth 2.0 / OIDC / SAML 2.0 / SCIM 2.0, SSO / MFA / conditional access, IGA and joiner-mover-leaver automation, licence optimisation, Terraform for identity, Okta Workflows, PowerShell, Python, Google Cloud (Cloud Run, Vertex AI, Workload Identity Federation, Firestore, BigQuery), agentic AI for identity operations (MCP tooling, Gemini, Claude Code), ISO 27001:2022 / NIST SP 800-53 audit evidence
+**Moderate match areas:** Go, SQL, GitHub Actions, Azure beyond Entra ID, LDAP / Kerberos / PKI / WS-Federation, Google Workspace identity, Jira / JSM, phishing-resistant MFA (FIDO2), device trust and risk-based access (reserve items, not headline delivery), SailPoint (design exposure only), AWS (fundamentals only), C#/.NET (early career), ITIL / IT service management (early TCS years)
+**Weak match areas:** Auth0 hands-on, CyberArk or any dedicated PAM tool, SailPoint in production, policy engines (OPA, Cedar, OpenFGA), agent frameworks beyond MCP (LangChain etc.), Java, AWS beyond fundamentals, HIPAA / FedRAMP, NetSuite, CISSP-level certification requirements, lifelong deep AD administration, React / JavaScript (removed from skills by decision)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +76,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** workforce identity engineering and architecture (Okta, Entra ID) at 2,500-8,500 identity scale; greenfield Okta deployments; IdP migrations in both directions (Okta to Azure AD at TCS, Entra ID and Google Workspace to Okta at OVO); Active Directory decommissioning; IGA, JML and licence optimisation; identity automation (Okta Workflows, Terraform, PowerShell); agentic AI for IT and identity operations in production; Okta SME and consulting delivery; leading small IAM teams (3-6 engineers); regulated UK fintech and UK energy environments
+**Moderate:** IAM solution consulting and pre-sales due diligence (TCS, delivery-side, no quota); security engineering adjacent to identity (zero trust, audit evidence, access assessments); developer-platform work (paved-road SSO, Backstage, keyless workload identity); forward-deployed or solutions engineering for identity products; IT service management and enterprise support (TCS 2011-2019)
+**Entry-level (no evidence in the profile):** customer identity (CIAM) at consumer scale, PAM engineering, application security and penetration testing, data engineering or ML research, people management above team-lead level, CISO or executive security ownership, quota-carrying sales
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -90,11 +92,22 @@ Does the role and company culture match the behavioral profile?
 
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
+**Candidate-specific (Pratik Bhatt, stated 2026-09-02):** score high for build-fast-fail-fast cultures where thinking differently is welcomed and engineers get autonomy. Score low, and say why, where the posting or reviews signal micromanagement, a bossy culture or bad behaviour. Team-lead and individual-contributor framings are both fine.
+
 ### 4. Location & Logistics (Pass/Fail + Notes)
 - Within commute range: PASS
 - Remote with occasional office: PASS
 - Requires relocation: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
+
+**Candidate-specific (Pratik Bhatt, Gandhinagar, India, fully remote):**
+- Remote from India for a UK/EU/US employer (contractor or employee, any of those timezones): PASS
+- Remote-in-India, or hybrid/onsite in Ahmedabad or Gandhinagar: PASS
+- Onsite/hybrid elsewhere in India (Bengaluru, Pune, Hyderabad, Mumbai, Delhi NCR): FLAG, relocation within India not yet discussed with the user
+- Onsite/hybrid outside India with sponsorship stated ("we sponsor", "visa support"): FLAG and of interest, especially Sweden and intermediary-based engagements
+- Onsite/hybrid outside India, sponsorship silent or excluded: FAIL unless the user says otherwise
+- Frequent international travel: FLAG, availability not stated
+- Working hours: Pratik's window is 09:00-24:00 IST (03:30-18:30 UTC). UK, Europe and Middle East hours: PASS. Japan or Australia hours: PASS with a note (early start is fine). Pure US shifts (US Pacific, or a full US Eastern day): FLAG, acceptable only if the pay is very high; partial US-East overlap that ends by 18:30 UTC is fine
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -107,19 +120,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Senior/Principal Identity Engineer or IAM Architect roles for UK/EU/US employers, remote from India or with sponsorship; full-time, contract or fractional
+- Establish agentic AI for identity operations as a core specialism (AI-identity, non-human identity, forward-deployed identity engineering) on top of the Okta and Entra ID track record
+- Keep Okta SME standing (five certifications, exam authoring) while broadening into Entra ID, IGA leadership and architecture-level ownership
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize (stated 2026-09-02): architecting IAM and IAM + AI solutions; designing greenfield identity platforms, sequencing zero-disruption migrations, automating lifecycle and JML, building tooling and agentic AI assistants, presenting evidence to leadership, mentoring engineers
+- Tasks that drain (stated 2026-09-02): generic support work (helpdesk, L1/L2 operations without engineering scope), pure US-hours shifts, anything run by micromanagement; quota-carrying sales and PAM-only administration remain friction from the profile gaps
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: employed (Lognormal Analytics, embedded at OVO Energy) and actively moving on: OVO has been acquired by E.ON, the merger is starting, and there is no visibility on the role's future (interview answer, never a CV talking point). Compensation floor: INR 65 lakh (6.5 million INR) fixed CTC with no variable component, matching current pay; down to INR 55 lakh only for an exciting remote role on non-US hours
+- **Flexibility**: remote from Gandhinagar, India, working window 09:00-24:00 IST (UK, Europe and Middle East covered; Japan or Australia possible; pure US shifts only for very high pay); travel availability not stated; relocation within India not yet discussed
+- **Professional development**: renew Okta Workflows Specialty and SC-300 (exams September 2026); Okta Consultant, Administrator and Professional lapse January 2027; grow toward executive-level ownership and the AI-identity specialism
 
 ### 6. Salary Benchmark (Optional)
 
@@ -142,6 +155,8 @@ Present findings as:
 Interpret results relative to the baseline defined in the data file's metadata. For index-based data, higher typically means above-market compensation.
 
 If the salary tool is not configured, skip this section.
+
+**Candidate baseline (Pratik Bhatt, 2026-09-02):** whether or not the tool is configured, compare any posted range against INR 65 lakh fixed CTC, the floor (INR 55 lakh only for an exciting remote non-US-hours role). Convert GBP, EUR or USD ranges at the current exchange rate, count fixed pay only (bonus, equity and variable do not count toward the floor), and state the comparison in the evaluation. A posting with no range passes with a note.
 
 ## Output Format
 

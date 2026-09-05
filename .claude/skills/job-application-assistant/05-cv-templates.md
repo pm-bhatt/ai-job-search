@@ -52,7 +52,7 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Pratik Bhatt - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -62,16 +62,22 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Pratik}{Bhatt}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Gandhinagar, Gujarat, India (remote; UK/EU hours)}{}{}
+\phone[mobile]{+91 99790 87281}
+\email{bhattpratik@live.com}
+\extrainfo{\href{https://www.linkedin.com/in/bhattpratikm}{LinkedIn}, \href{https://github.com/pm-bhatt}{GitHub}, \href{https://www.credly.com/users/bhattpratik}{Credly}}
 
 \begin{document}
 \makecvtitle
+
+% Positioning line: a centered bold line directly under the header. Do NOT use
+% moderncv's \title{}: in banking style it renders at name size on the name line
+% and wraps to three lines. Pick the line per role type from 01-candidate-profile.md.
+\vspace{-10pt}
+\begin{center}\textbf{\large Senior Identity Architect / Engineer \textperiodcentered{} Agentic AI for Identity Operations}\end{center}
 
 % 1. Profile statement (1-3 sentences, tailored per role)
 % 2. Skills section
@@ -118,6 +124,26 @@ Two related patterns are fine and should be kept:
 
 Section headings such as `\section{Core Competencies}`, `Professional Experience`, `Education`, `Languages`, `Publications`, `Honors and Awards`, `References` (and any others your template defines), plus the `Available upon request.` line under References, are all **literal English text baked into the template** - they do not translate themselves. Whenever the CV language (see `CV language` in the candidate profile) is not English, translate every one of these too, whatever they are, not just the body prose - a CV with a fully localized profile statement and bullets sitting under untouched English section headers reads as sloppy and inconsistent, and it's an easy thing to forget precisely because the prose translation is the obvious, visible part of the job. Worked example for Spanish: `Competencias Clave`, `Experiencia Profesional`, `Educaci\'on`, `Idiomas`, `Publicaciones`, `Distinciones y Premios`, `Referencias`, `Disponibles a solicitud.` The same rule applies for any other target language - check this explicitly during the verification pass.
 
+## Candidate-Specific CV Rules (Pratik Bhatt)
+
+These come from `documents/pratik-bhatt-profile-master.md` (mirrored in `01-candidate-profile.md`) and override the generic guidance in this file where they conflict.
+
+- **Closed world.** Every line traces to `01-candidate-profile.md` plus the target posting. Anything else is `[MISSING]`, never inferred.
+- **Education is omitted by default.** Skip the Education section entirely (the block in `cv/main_example.tex` is commented out). Include it only when the posting makes a degree a hard filter or the user asks for it for a specific application. This overrides "Always include your highest degrees" below.
+- **OVO entry uses the fixed wording** from Standing Rule 3 in `01-candidate-profile.md`; Sangyaa Consulting is folded into it, never a separate entry. Never "OVO employee".
+- **Never the title "Director".** Name is `Pratik Bhatt`, never "Pratick".
+- **Years of experience:** 15+ as of September 2026 (counted from April 2011). Recompute each year.
+- **Max 6 bullets for the OVO role** per application, selected from the bullet bank; ◇ reserve bullets only when the posting calls for them.
+- **Metrics stay with their employer** (ledger in `01-candidate-profile.md`); never add figures together. 54.8% (L1 deflection) and 70% (ticket volume within 30 days) have different denominators, so name which one you use.
+- **Certifications:** base CV lists Okta Consultant, Okta Developer, Okta Workflows Specialty and SC-300; add Administrator, Professional, AZ-900 and MCT only when the posting asks. Never present an expired certification as active: "Workflows Specialty (renewal Sept 2026)" and "SC-300 (2021-2023; renewal Sept 2026)" until renewed.
+- **Never list** anything from the never-list in `01-candidate-profile.md` (Sangyaa Super Agent, MCPlex, IdentityLens, Hermes, Identity Genie v2, pending nominations, upcoming talks).
+- **Sponsorship:** when a posting asks about work authorisation, state plainly that roles outside India require sponsorship.
+- **Positioning line** is a centered bold line directly under `\makecvtitle` (see the Document Structure block), never moderncv's `\title{}`, which renders at name size in banking style and wraps. Pick it from the table in `01-candidate-profile.md` per role type; the profile statement templates below map to them.
+- **Claude Code by name** whenever agentic coding or AI-assisted engineering is mentioned; it is a genuine part of the AI engineering skill set and of the IIMA Ventures talk.
+- **Template:** stock moderncv banking (this file), confirmed 2026-09-02 when Pratik delegated the choice: the compile loop, 2-page rule and ATS text-layer checks are built around it. The master profile's Sangyaa design system (Fraunces, Bricolage Grotesque, `#0451F7` links) stays unused unless a custom template is later registered via `/add-template`.
+- **Section order for this candidate:** profile statement, core competencies, professional experience, certifications and recognition, languages, references. No Education, no Publications (none peer-reviewed; the OktaScripts library and the case study go under Recognition with links).
+- **Currency and symbols:** write `\pounds` for £ and `\$` for $ in LaTeX; write "approx." instead of `~` or `≈`; escape every `%` in metrics bullets.
+
 ## Section-by-Section Tailoring
 
 ### Profile Statement / Elevator Pitch (Best Practice)
@@ -127,14 +153,24 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 When the role sits outside your home domain, **lead with the domain-transfer argument** - the one or two sentences connecting your background to their problem (e.g. wave physics to radar signal processing) belong in the profile statement's opening, not buried in the cover letter. It is the strongest card a domain-changer holds; play it first.
 
-**Create 2-3 profile statement templates for your main role types:**
+**Profile statement templates for Pratik Bhatt's main role types.** Every clause below comes from the "Summary Clauses" and bullet banks in `01-candidate-profile.md`; reorder and trim per posting, never add. Each maps to a positioning line from the same file, which goes in `\title{}`.
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Senior Identity Engineer / IAM Architect roles (default positioning line):**
+> Senior Identity Architect / Engineer with 15+ years designing, automating and operating enterprise identity across energy, fintech and global consulting (Okta and Microsoft Entra ID). Currently leading identity engineering at OVO Energy: delivered a greenfield Okta implementation for approx. 8,400 users, migrated the estate off Entra ID and Google Workspace, and now running the on-premises Active Directory decommissioning programme. Designed and operates a production agentic AI assistant for identity operations (approx. 54.8% L1 ticket deflection, approx. 48 requests per GBP 1 running cost). Selected by Okta as a Subject Matter Expert to author questions for the Okta Certified Administrator hands-on configuration exam; five Okta certifications held (Workflows Specialty renewal Sept 2026).
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For hands-on IAM Infrastructure Engineer / Okta SME roles (positioning line A):**
+> Senior IAM Infrastructure Engineer and Okta SME with 15+ years in enterprise identity. Delivered a greenfield Okta deployment for approx. 8,400 users at OVO Energy under dual-IdP coexistence with zero service interruption, with SCIM and joiner-mover-leaver automation and keyless service-to-service auth (self-hosted OIDC issuer plus GCP Workload Identity Federation). At Tide, managed authentication policies and OIDC apps as code in Terraform and automated identity administration in PowerShell (approx. 24 person-hours saved per month). Deep implementation command of OAuth 2.0, OIDC, SAML 2.0 and SCIM 2.0.
+
+**For IAM / IGA Consultant roles (positioning line B):**
+> IAM and IGA consultant with 15+ years across energy, fintech and global consulting, specialising in identity governance, lifecycle automation and licence optimisation. At Tide, led workplace identity end to end and delivered GBP 190k+/year savings from identity consolidation and automation, of which approx. USD 60k/year came from Okta Workflows licence optimisation. At OVO Energy, extended SCIM and joiner-mover-leaver automation with IGA controls that reclaim Salesforce licences automatically, and established the MFA and access-governance baseline for approx. 8,400 users. Led an Okta-to-Azure AD migration of 300+ applications at Tata Consultancy Services with zero business disruption.
+
+**For AI-identity, non-human identity and forward-deployed identity roles:**
+> Identity engineer building production agentic AI for identity operations. Designed, built and operates Okta Genie at OVO Energy: a Google Chat and Slack assistant on Cloud Run and Vertex AI Gemini with MCP tooling for Okta, launched into production in March 2026, delivering approx. 54.8% L1 ticket deflection and a 70% reduction in identity-ticket volume within 30 days. Removed long-lived secrets from automation with a self-hosted OIDC issuer and GCP Workload Identity Federation. 15+ years of enterprise identity (Okta, Microsoft Entra ID) underneath, with ISO 27001:2022-aligned audit logging and PII redaction built in.
+
+**For Technical Consultant / Solutions Engineer roles (positioning line D; pre-sales gap applies):**
+> Technical consultant in identity and developer platforms with 15+ years of hands-on delivery. Pre-sales due diligence and IAM solution architecture for enterprise clients at Tata Consultancy Services, including a 300+ application Okta-to-Azure AD migration and an Okta SSO delivery for a Singapore retail client with a team of 6. Delivered paved-road SSO (OIDC/SAML) with MFA for developer self-service at OVO Energy, and 350+ SSO integrations across Tide and OVO. Selected by Okta as a Subject Matter Expert for the Okta Certified Administrator exam.
+
+Drafting note for the last template: there is no quota-carrying tenure, so the consulting evidence is delivery-side. Say so in the fit table; never imply a sales record.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

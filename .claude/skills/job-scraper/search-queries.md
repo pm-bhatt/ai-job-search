@@ -1,84 +1,169 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- Populated by /setup on 2026-09-02 for Pratik Bhatt: identity engineering and architecture,
+     based in Gandhinagar, India, fully remote, targeting India + remote UK/EU/US.
+     Re-run /setup --section search to reconfigure. -->
 
 ## Installed portal CLIs (primary for `/scrape`)
 
-`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; Danish demos and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
+`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; the India and remote boards below and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
 
-The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
+The `site:` query templates in this file are the **WebSearch fallback**, for portals without a CLI, company career pages, or when a CLI fails.
 
-**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
+**Enabled for this profile (India + remote + UK/EU/US):**
+- `linkedin-search` (location strings: `Remote`, `India`, `United Kingdom`, `Ahmedabad`)
+- `freehire-search` (tech-first aggregator across ~50 ATS platforms; best for UK/EU/US remote roles)
+- `company-pages-search` (registry in `company_pages.json` at the repo root, seeded 2026-09-05 with fintech/banking, manufacturing and IT-product companies and tracked in git at Pratik's request; one request per company per run, so prune entries you stop caring about)
+- India tech boards: `hirist-search`, `instahyre-search`, `cutshort-search`, `iimjobs-search`, `protocoljobs-search`, `randstad-india-search`
+- Remote boards: `remoteok-search`, `weworkremotely-search`, `himalayas-search`, `otta-search`
+- Startup and AI boards: `ycombinator-search`, `aijobs-search` (AI-identity and agentic-AI roles only)
+
+**Disabled:** `apna-search` and `foundit-search` (marked broken 2026-08-17; blue-collar and detail-only boards respectively), and the four Danish demo portals (`jobindex`, `jobnet`, `jobbank`, `jobdanmark`), which stay `enabled: false` because this profile does not target Denmark.
+
+**Language scope:** queries are English-only by design. Identity-engineering postings in India, the UK, the EU and the US are written in English; Hindi and Gujarati stay declared in the CLAUDE.md Languages table for the Language Gate but generate no query variants. A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded. See `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule.
+
+**Seniority scope:** senior, principal, lead, staff, architect and consultant levels. Skip junior, associate, internship and generic IT support postings (helpdesk, L1/L2 operations). "Director"-titled roles are not a target (and the title is never used on Pratik's own documents).
+
+**Engagement types:** full-time, contract and fractional all count; keep contract and B2B postings in the results.
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (CLI-backed):
+- **linkedin.com/jobs** - filter: Remote / India / United Kingdom; also covered by `linkedin-search` CLI
+- **hirist.tech**, **instahyre.com**, **cutshort.io**, **iimjobs.com**, **protocoljobs.ai**, **randstad.in** - India tech boards with CLIs
+- **remoteok.com**, **weworkremotely.com**, **himalayas.app**, **welcometothejungle.com** (Otta) - remote boards with CLIs
+- **freehire.me** - multi-ATS aggregator for UK/EU/US tech roles
+- **workatastartup.com**, **aijobs.net** - startup and AI boards with CLIs
 
-Secondary (company career pages via Google):
+Secondary (WebSearch fallback, no CLI):
+- **naukri.com** - India's largest general job board; `site:` queries only
+- **Identity vendor and partner career pages** (Okta, Microsoft, Google Cloud, IGA vendors, Okta partners) - register the ones you want in `company_pages.json` for `company-pages-search`; otherwise `site:` queries
 - Direct Google searches with `site:` filters for known target companies
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Combine each query with location terms (`Remote`, `India`, `United Kingdom`, `Europe`, `Ahmedabad`) where the site supports it; for CLIs, translate the quoted terms into the portal's own flags.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+**Organize by function, not job title.** The same underlying work carries different titles across companies and markets, so each category is named after the function and lists several plausible titles as query variants.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Identity engineering and architecture (workforce identity platforms: Okta, Entra ID)
 
-These match your strongest and most desired career direction.
+Function: designing, building and operating enterprise workforce identity; greenfield deployments, IdP migrations, AD decommissioning, identity as code.
 
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
-```
+Titles: Senior Identity Engineer, Principal Identity Engineer, Staff Identity Engineer, IAM Engineer, Senior IAM Engineer, IAM Architect, Identity Architect, Identity and Access Management Architect, Okta Engineer, Okta Architect, Workforce Identity Engineer, Identity Platform Engineer.
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+Keywords: Okta, Entra ID, Azure AD, SCIM, OIDC, SAML, Terraform, Okta Workflows, Active Directory decommissioning.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+"Senior Identity Engineer" Okta Remote
+"Identity Engineer" Okta OR "Entra ID" India
+"IAM Architect" Okta OR "Entra ID" Remote
+"IAM Engineer" Okta SCIM Remote United Kingdom
+"Okta Engineer" OR "Okta Architect" Remote
+"Identity Platform Engineer" Terraform Okta Remote
+site:linkedin.com/jobs "Identity Engineer" Okta Remote
+site:linkedin.com/jobs "IAM Architect" Okta India
+site:linkedin.com/jobs "Senior IAM Engineer" "Entra ID" Remote
+site:naukri.com "IAM Architect" Okta
+site:naukri.com "Okta" "identity engineer"
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
-
-Adjacent roles you could pivot into.
+Target-domain variants (stated 2026-09-05: fintech, finance and banking; manufacturing; IT product companies):
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+"IAM Architect" fintech OR bank OR banking Remote
+"Identity Engineer" Okta fintech United Kingdom
+"IAM Engineer" manufacturing Okta OR "Entra ID"
+"Identity Architect" "product company" OR SaaS India
+site:linkedin.com/jobs "IAM" fintech Okta Remote
+site:linkedin.com/jobs "Identity" "Access Management" manufacturing
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 2: Okta SME, IAM consulting and IGA (identity governance, lifecycle, licence optimisation)
 
-Wider net for general technical roles.
+Function: consulting delivery and governance on identity platforms; JML automation, SCIM provisioning, access reviews, licence reclamation.
+
+Titles: Okta Consultant, Senior Okta Consultant, IAM Consultant, Identity Consultant, IGA Engineer, Identity Governance Engineer, Identity Lifecycle Engineer, IAM Specialist, Senior Okta Administrator, Okta Subject Matter Expert.
+
+Keywords: Okta, IGA, identity governance, joiner mover leaver, SCIM, access reviews, licence optimisation, Okta Workflows.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+"Okta Consultant" Remote
+"IAM Consultant" Okta OR "Entra ID" Remote
+"IGA Engineer" OR "Identity Governance" Okta Remote
+"Identity Governance and Administration" engineer India
+"Okta" "subject matter expert" identity
+"Senior Okta Administrator" Remote
+site:linkedin.com/jobs "Okta Consultant" Remote
+site:linkedin.com/jobs "IGA" Okta India
+site:linkedin.com/jobs "IAM Consultant" Okta United Kingdom
+site:naukri.com "IAM Consultant" Okta
+```
+
+### Priority 3: AI-identity, non-human identity and forward-deployed identity engineering
+
+Function: building agentic AI and workload-identity systems for security and identity operations; MCP tooling, keyless workload identity, LLM assistants for IT operations.
+
+Titles: Non-Human Identity Engineer, Machine Identity Engineer, Workload Identity Engineer, Identity Security Engineer, AI Security Engineer, Forward Deployed Engineer (identity or security), Agentic AI Engineer (security), Solutions Architect (identity and AI), AI Engineer (IT operations).
+
+Keywords: non-human identity, workload identity, machine identity, agentic AI, MCP, Vertex AI, Gemini, LLM, identity security, zero trust.
+
+```
+"non-human identity" engineer Remote
+"workload identity" OR "machine identity" engineer Remote
+"Forward Deployed Engineer" identity OR security Remote
+"agentic AI" identity OR IAM engineer
+"AI security engineer" identity Remote
+"MCP" identity OR IAM engineer Remote
+"identity security" engineer agentic Remote
+site:linkedin.com/jobs "non-human identity" Remote
+site:linkedin.com/jobs "Forward Deployed Engineer" identity
+site:linkedin.com/jobs "AI engineer" "identity" Okta Remote
+aijobs.net: identity OR IAM OR "security" (via aijobs-search)
+```
+
+### Priority 4: Broader security, platform and consulting (wider net)
+
+Function: security and platform engineering where identity is the core, plus customer-facing identity engineering.
+
+Titles: Security Engineer (IAM), Senior Security Engineer (identity), Zero Trust Engineer, Cloud Security Engineer (identity), Platform Engineer (identity, SSO), Developer Platform Engineer, Solutions Engineer (identity vendor), Technical Consultant (identity and access), Fractional IAM Architect, IAM Contractor.
+
+```
+"Security Engineer" IAM Okta Remote
+"Zero Trust" engineer identity Remote
+"Solutions Engineer" Okta OR "identity" Remote
+"Technical Consultant" identity "access management" Remote
+"Platform Engineer" SSO OIDC identity Remote
+"IAM" contract OR fractional architect Remote
+site:linkedin.com/jobs "Security Engineer" "IAM" Remote
+site:linkedin.com/jobs "Solutions Engineer" identity Okta
+site:naukri.com "Security Engineer" IAM Okta
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Pratik is fully remote from Gandhinagar, Gujarat, India, already serving UK/EU clients on their hours, with work authorisation in India only. Classify each result:
+
+- **Ideal:** Remote (worldwide, or open to India-based engineers), remote for a UK, EU or Middle East employer or intermediary on their hours, Sweden-remote
+- **Acceptable:** Remote-in-India; hybrid or onsite in Ahmedabad or Gandhinagar; remote for a US employer on a US-morning overlap schedule; remote for a Japan or Australia employer with an early start
+- **Borderline (flag):** onsite or hybrid elsewhere in India (Bengaluru, Pune, Hyderabad, Mumbai, Delhi NCR), relocation within India not yet confirmed; onsite or hybrid abroad where the posting states sponsorship, of interest but flag it
+- **Too far:** onsite or hybrid abroad with sponsorship silent or excluded; any posting requiring citizenship, permanent residency or a security clearance (Eligibility Gate fail)
+
+Postings that state "must be located in <country>" without a sponsorship note go to Too far unless the country is India.
+
+## Hours and Compensation Filter
+
+Pratik's working window is 09:00-24:00 IST (03:30-18:30 UTC), recorded 2026-09-02.
+- UK, Europe and Middle East hours: keep
+- Japan or Australia hours: keep, note the early start
+- Pure US shifts (US Pacific, or a full US Eastern day): flag; keep only when the posting's pay is very high
+- Generic IT support roles (helpdesk, L1/L2 operations without engineering or architecture scope): drop, whatever the title says
+
+Compensation floor: INR 65 lakh (6.5 million INR) fixed CTC, no variable, equal to current pay; down to INR 55 lakh only for an exciting remote role on non-US hours. When a posting states a range, convert it at the current exchange rate, compare fixed pay only, and flag anything below the floor rather than silently dropping it. Postings without a range pass.
 
 ## Language Filter
 
-Your working languages and levels are in CLAUDE.md's Languages table. When filtering scraped results, apply `04-job-evaluation.md`'s Language Gate: a posting requiring a language you haven't declared at all is excluded; a posting requiring a higher level than you declared in a language you do work in is not excluded, flag it clearly instead (see `job-scraper/SKILL.md`'s Step 3 "Quick Fit Assessment" for how the flag surfaces in `/scrape` output). Postings simply *written* in a language you don't work in, that don't require it on the job, are fine.
+Your working languages and levels are in CLAUDE.md's Languages table (English, Hindi, Gujarati). When filtering scraped results, apply `04-job-evaluation.md`'s Language Gate: a posting requiring a language you haven't declared at all (German, French, Swedish, Dutch and so on as a job condition) is excluded; a posting requiring a higher level than you declared in a language you do work in (for example "native English") is not excluded, flag it clearly instead (see `job-scraper/SKILL.md`'s Step 3 "Quick Fit Assessment" for how the flag surfaces in `/scrape` output). Postings simply *written* in a language you don't work in, that don't require it on the job, are fine.
 
 ## Date Filter
 
@@ -87,4 +172,6 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- "/scrape okta" -> Priority 1 and 2 queries plus custom Okta-specific queries
+- "/scrape ai identity" -> Priority 3 queries plus custom agentic-AI and non-human-identity queries
+- "/scrape contract" -> all categories with contract, B2B and fractional terms added

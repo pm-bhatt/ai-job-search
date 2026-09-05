@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Pratik Bhatt
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Pratik Bhatt, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,79 +10,122 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
+**Source of truth:** `documents/pratik-bhatt-profile-master.md` (v1.1, 2026-09-02) is the closed-world fact source. Its structured copy is `.claude/skills/job-application-assistant/01-candidate-profile.md`. Anything not in those files is `[MISSING]`, never inferred.
+
+### Standing rules (non-negotiable, from the master profile)
+- **Name:** `Pratik Bhatt`, this exact spelling everywhere. Never "Pratick".
+- **Never use the title "Director".**
+- **OVO employment framing, fixed wording, do not paraphrase:** *Senior Identity Engineer, embedded at OVO Energy — Apr 2025–Jan 2026 as independent contractor via Sangyaa Consulting; Jan 2026–present as employee of Lognormal Analytics (engineering services vendor to OVO).* Never describe Pratik as an OVO employee. Sangyaa Consulting is folded into the OVO entry, never listed separately.
+- **Years of experience:** counted from April 2011 (RadixWeb). As of September 2026: **15+ years**. Recompute each year.
+- **Education is omitted from CVs by preference.** Use it only for application forms that require it, or when a posting makes a degree a hard filter.
+- **Closed world.** Every claim traces to the master profile plus the target posting. No memory, no inference, no "plausible" additions.
+- **Nothing pending or planned is an achievement.** The never-list is in `01-candidate-profile.md`.
+- **Evidence-only tone.** No objective statement, no soft-skills list, no adjective without a metric or artefact behind it.
+- **Metrics belong to a named employer** (ledger in `01-candidate-profile.md`). Never move a figure between employers or add figures together. The 54.8% deflection and 70% volume-reduction figures have different denominators; never use them interchangeably.
+- **Never present an expired certification as active.** Okta Workflows Specialty and SC-300 are expired with renewal exams scheduled September 2026; use the wording rules in `01-candidate-profile.md`.
+- **Work authorisation outside India requires sponsorship.** State it plainly whenever a posting asks.
+- **Default positioning line:** *Senior Identity Architect / Engineer · Agentic AI for Identity Operations* (variants per role type in `05-cv-templates.md`).
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Pratik Bhatt
+- **Location:** Gandhinagar, Gujarat, India (fully remote, serves UK/EU clients on their hours; no commute constraint; onsite roles outside India need visa sponsorship)
+- **Working window:** 09:00-24:00 IST (03:30-18:30 UTC): covers Europe and the Middle East fully and most of the UK day; Japan and Australia hours possible with an early start; pure US shifts only for very high pay
+- **Contact:** bhattpratik@live.com (canonical, no exceptions) · +91 99790 87281 · linkedin.com/in/bhattpratikm · github.com/pm-bhatt · credly.com/users/bhattpratik
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Professional working proficiency |
+  | Hindi | Full professional proficiency |
+  | Gujarati | Native |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed and actively moving on. Senior Identity Engineer embedded at OVO Energy as an employee of Lognormal Analytics (fixed wording above); OVO has been acquired by E.ON, the merger is starting, and there is no visibility on the role's future (interview answer only, never on a CV). Open to full-time, contract and fractional engagements: remote from India on UK/EU/Middle East hours (US hours only for very high pay), or sponsored relocation.
+- **LinkedIn headline:** "Identity & Access Management (IAM) Architect — Okta & Microsoft Entra ID | 15+ yrs | Greenfield Okta, AD decommissioning & IGA | Building production agentic AI for identity ops (Vertex AI, Gemini, MCP) | Okta SME"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+Omitted from CVs by preference; application forms only.
+- **B.E. (I.T.), Information Technology** (2008-2011) - VVP Engineering College, India
+- **Diploma (I.T.), Information Technology** (2005-2008) - Sir Bhavsinhji Polytechnic Institute, Bhavnagar, India
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Senior Identity Engineer, embedded at OVO Energy** (Apr 2025 - present) - **Sangyaa Consulting / Lognormal Analytics** (Remote, India; large UK energy supplier). Apr 2025-Jan 2026 as independent contractor via Sangyaa Consulting; Jan 2026-present as employee of Lognormal Analytics (engineering services vendor to OVO).
+  - Designed and delivered a greenfield Okta deployment for ~8,400 users (8,500+ identities), consolidating Microsoft Entra ID and Google Workspace into a single control plane with HR as the authoritative identity source
+  - Migrated business-critical apps to Okta SSO (Salesforce, Genesys, Cloudflare, Spotify Backstage) under dual-IdP coexistence with zero service interruption; now running the on-premises Active Directory decommissioning programme
+  - Designed, built and operates Okta Genie, a production agentic AI assistant for identity operations (Google Chat + Slack, launched 19 Mar 2026): ~54.8% L1 ticket deflection, 70% identity-ticket volume reduction within 30 days, ≈48 requests per £1
+  - Built keyless service-to-service auth (self-hosted static OIDC issuer + GCP Workload Identity Federation); SCIM/JML automation with IGA licence reclamation; ISO 27001:2022-aligned audit logging; GitHub Enterprise access assessment mapped to NIST SP 800-53 and presented to engineering leadership
+  - £50k+/year savings via stale-account removal, migration optimisation and workflow automation
+- **Workplace Identity Lead** (Jan 2022 - Apr 2025) - **Tide Platform Ltd** (UK fintech, regulated; remote)
+  - Owned the Okta estate end to end; led a 3-person IAM engineering team across Okta and Entra ID (~2,500-3,000 identities, 1,000+ employees)
+  - £190k+/year savings from identity consolidation and automation, including ~$60k/year SaaS licence optimisation via Okta Workflows (nested figure, never additive)
+  - Authentication policies and OIDC apps managed as code in Terraform; PowerShell automation saving ~24 person-hours/month; SCIM provisioning, automated JML and access-request workflows; OIDC/SAML integrations standardised with PKCE and JWKS key rotation
+- **Tata Consultancy Services** (Oct 2011 - Jan 2022, 10 yrs 4 mo). Progressed from IT infrastructure and service management into a specialist identity and access role for European (Nordic) enterprise clients.
+  - **IAM Consultant** (Oct 2019 - Jan 2022, Gandhinagar): led an Okta-to-Azure AD migration of 300+ applications with zero business disruption; led 6 engineers delivering Okta SSO for a Singapore retail client; pre-sales due diligence and IAM solution architecture
+  - **IT Support Engineer** (Apr 2017 - Oct 2019, Örebro County, Sweden, onsite): enterprise support across a ~3,000+ endpoint estate, C-level/VIP users, vendor coordination
+  - **IT Specialist** (Oct 2011 - Apr 2017, Gandhinagar): IT service management, change and release governance, software asset management with licence-cost savings, data-centre operations; CII National Award for Excellence in Energy Management 2016 (team recognition)
+- **Trainee Web Engineer (.NET)** (Apr 2011 - Sep 2011) - **RadixWeb** (Ahmedabad). C#/.NET, ASP.NET, SQL only; attribute nothing else to this period.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Okta (expert: administration, Workflows, APIs/SDKs, Event and Inline Hooks, Expression Language, Lifecycle Management, Workforce Identity), Microsoft Entra ID, Active Directory (incl. decommissioning), OAuth 2.0, OIDC, SAML 2.0, SCIM 2.0, SSO/MFA/conditional access, IGA and JML automation, Terraform, Okta Workflows, PowerShell (advanced), Python (production)
+- **Secondary:** Google Cloud (Cloud Run, Firestore, Vertex AI, Workload Identity Federation, BigQuery, Secret Manager, Pub/Sub), Microsoft Azure, Go, SQL, GitHub Actions, REST API automation, LDAP, WS-Federation, Kerberos, PKI, Google Workspace Identity; SailPoint (design exposure only, not hands-on production); AWS (fundamentals only); C#/.NET (early career only)
+- **Domain:** Enterprise workforce identity in energy, fintech and global consulting; Zero Trust; ISO 27001:2022, NIST SP 800-53, SOX, GDPR, audit evidence and incident response; agentic AI for identity operations (MCP tooling, Vertex AI / Gemini, Claude Code, secure tool-integration patterns)
+- **Software:** Postman, Jira / JSM, Docebo LMS, Salesforce, Genesys, Cloudflare, Spotify Backstage (SSO integration), GitHub Enterprise
+- **Do not list (removed by decision):** React, JavaScript, eval harnesses, Gravitee API Gateway
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Okta Certified Consultant** (Workforce Identity) - active, expires 3 Jan 2027
+- **Okta Certified Developer** (Workforce Identity) - active, expires 16 Dec 2027
+- **Okta Certified Administrator** (Workforce Identity) - active, expires 3 Jan 2027
+- **Okta Certified Professional** (Workforce Identity) - active, expires 3 Jan 2027
+- **Okta Certified Workflows - Specialty** - expired 20 Aug 2026; renewal expected complete by end of September 2026, still expired until confirmed (write "Workflows Specialty (renewal Sept 2026)")
+- **Microsoft SC-300 Identity and Access Administrator Associate** - expired 10 Aug 2023; renewal expected complete by end of September 2026, still expired until confirmed (write "SC-300 (2021-2023; renewal Sept 2026)")
+- **Microsoft AZ-900 Azure Fundamentals** - issued 15 Jan 2021, no expiry
+- **Microsoft Certified Trainer** 2022-2023 and 2023-2024 (historical); MCT Alumni active to 31 Dec 2026
+- **ITIL Foundation** (2015) · **Lean Six Sigma Green Belt** (2015)
+- Base CV shows Okta Consultant, Developer, Workflows Specialty and SC-300; the rest only when a posting asks for them
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- No peer-reviewed publications. Public artefacts: open-source PowerShell automation library for Okta administrators (github.com/pm-bhatt/OktaScripts, peer-reviewed by Okta engineering); anonymised case study "Agentic AI for Enterprise Identity Operations".
 
-### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+### Awards and Recognition
+- Okta Subject Matter Expert - selected by Okta to author questions for the Okta Certified Administrator hands-on configuration exam
+- CII National Award for Excellence in Energy Management - team recognition, as Data Centre Engineer (2016)
+- Invited speaker - IIMA Ventures' inaugural "Claude Code for Everyone: Ahmedabad" (3,000+ registrations for 100 seats), delivered
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+No formal assessment on file. Self-described preferences recorded 2026-09-02; artefact-based traits are marked *[inferred]* (detail in `02-behavioral-profile.md`).
+- **Build fast, fail fast** - thrives on rapid iteration and in places where thinking differently is welcomed
+- **Builds tooling rather than tolerating manual work** - open-source OktaScripts library, PowerShell automation saving ~24 person-hours/month, Okta Genie built where no native Google Chat to Okta integration existed *[inferred]*
+- **Zero-disruption delivery discipline** - dual-IdP coexistence at OVO, 300+ app migration at TCS, sequenced cutovers of revenue-critical apps *[inferred]*
+- **Communication style:** polite; evidence-led in writing (metrics ledger, leadership reporting, exam authoring, public speaking)
+- **Team or IC:** equally happy leading a small team (3 at Tide, 6 at TCS) or delivering as an individual contributor
+- **Strengths:** end-to-end ownership of identity estates, migration sequencing at scale, mentoring engineers (Microsoft Certified Trainer 2022-2024)
+- **Growth areas:** no formal pre-sales or quota-carrying tenure; executive-level portfolio ownership (leadership presentations yes, CISO/board ownership no); PAM tooling and policy engines (OPA, Cedar, OpenFGA) not yet hands-on
+- **Thrives in:** remote delivery embedded in UK/EU enterprise teams with end-to-end ownership and autonomy
+- **Drained by:** micromanagement, bossy culture, bad behaviour
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Architecting IAM and IAM + AI solutions (stated 2026-09-02): production agentic AI for identity operations with keyless workload identity
+- Greenfield identity platforms at scale and complex IdP migrations (Okta and Entra ID, both directions)
+- Identity governance that pays for itself (licence optimisation, JML automation)
+- Avoid: generic support roles, and pure US shifts unless the pay is very high
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+Stated 2026-09-05: fintech, finance and banking; manufacturing; IT product companies. The watchlist for `company-pages-search` is `company_pages.json` at the repo root.
+- Fintech, finance and banking: UK, EU, Middle East and Indian banks and fintechs (proven in UK fintech at Tide and UK energy at OVO)
+- Manufacturing and industrials: large workforce identity estates at European, UK and Indian manufacturers
+- IT product companies, including identity and security vendors: Okta ecosystem, Microsoft Entra, IGA vendors, AI-identity and non-human-identity startups
+- Role types: Senior/Principal Identity Engineer, IAM Architect, Okta SME/Consultant, IGA Engineer, AI-identity / non-human-identity security, Forward Deployed Engineer (identity), Solutions Engineer (identity; pre-sales gap noted)
+- Specific companies to monitor: seeded in `company_pages.json` on 2026-09-05 across the three domains; prune or extend freely
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Roles requiring citizenship, permanent residency or security clearance outside India (hard fail in the Eligibility Gate)
+- Onsite or hybrid roles outside India with no visa sponsorship
+- Generic IT support roles (helpdesk, L1/L2 operations without architecture or engineering scope)
+- Pure US-hours shifts, unless the pay is very high
+- Micromanagement, bossy culture or bad behaviour (research reviews before applying)
+- Any document using the title "Director", or listing pending or planned work as an achievement
+- **Compensation:** minimum INR 65 lakh (6.5 million INR) fixed CTC, no variable component, matching current salary; can go down to INR 55 lakh only for an exciting role that is remote on non-US hours. Convert foreign-currency ranges at the current rate and compare fixed pay only
+- Travel availability and relocation within India: still not recorded
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

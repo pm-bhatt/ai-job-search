@@ -1,8 +1,9 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Pratik Bhatt
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Populated by /setup on 2026-09-02 from documents/pratik-bhatt-profile-master.md v1.1.
+%% Every line traces to that file; tailored CVs select from it, never add to it.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -33,7 +34,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Pratik Bhatt - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -41,26 +42,31 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Pratik}{Bhatt}
+\address{Gandhinagar, Gujarat, India (remote; UK/EU hours)}{}{}
+\phone[mobile]{+91 99790 87281}
+\email{bhattpratik@live.com}
+\extrainfo{\href{https://www.linkedin.com/in/bhattpratikm}{LinkedIn}, \href{https://github.com/pm-bhatt}{GitHub}, \href{https://www.credly.com/users/bhattpratik}{Credly}}
 
 \begin{document}
 
 \makecvtitle
 
+% Positioning line: a centered line under the header. Do NOT use moderncv's \title{}:
+% in banking style it renders at name size on the name line and wraps to three lines.
+% Pick the line per role type from 01-candidate-profile.md. Never "Director".
+\vspace{-10pt}
+\begin{center}\textbf{\large Senior Identity Architect / Engineer \textperiodcentered{} Agentic AI for Identity Operations}\end{center}
+
 % ============================================================
 %     PROFILE STATEMENT
 % ============================================================
 
-\vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\vspace{2pt}
+\small{Senior Identity Architect / Engineer with 15+ years designing, automating and operating enterprise identity across energy, fintech and global consulting (Okta and Microsoft Entra ID). Currently leading identity engineering at OVO Energy: delivered a greenfield Okta implementation for approx. 8,400 users, migrated the estate off Entra ID and Google Workspace, and now running the on-premises Active Directory decommissioning programme. Designed and operates a production agentic AI assistant for identity operations (approx. 54.8\% L1 ticket deflection). Selected by Okta as a Subject Matter Expert to author questions for the Okta Certified Administrator hands-on configuration exam.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -70,15 +76,19 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Identity platforms}: Okta (expert: administration, Workflows, APIs/SDKs, Event/Inline Hooks, Expression Language, Lifecycle Management), Microsoft Entra ID, Active Directory (incl. decommissioning), Google Workspace; SailPoint (design exposure).
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Protocols and standards}: OAuth 2.0 (scopes, PKCE, token/claims design, JWKS, key rotation), OIDC, SAML 2.0, SCIM 2.0, LDAP, WS-Federation, Kerberos, PKI.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Authentication and access}: SSO, MFA (incl. phishing-resistant/FIDO2), step-up and risk-based auth, conditional access, device trust, passwordless.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Lifecycle and governance (IGA)}: joiner-mover-leaver automation, SCIM provisioning, JIT, access requests and certifications, entitlement management, licence optimisation, RBAC, ABAC, SoD, least privilege.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Automation and IaC}: Terraform, Okta Workflows, PowerShell (advanced), Python (production), Go, SQL, GitHub Actions, REST APIs.
+
+\item \textbf{Cloud, security and compliance}: Google Cloud (Cloud Run, Firestore, Vertex AI, Workload Identity Federation, BigQuery, Secret Manager, Pub/Sub), Azure; Zero Trust, ISO 27001:2022, NIST SP 800-53, SOX, GDPR.
+
+\item \textbf{AI engineering}: agentic AI for IAM operations, MCP tooling, Vertex AI / Gemini, Claude Code, secure tool integration.
 
 \end{itemize}
 
@@ -90,54 +100,81 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- OVO Energy (fixed wording: embedded via Sangyaa Consulting, then Lognormal Analytics; never "OVO employee") ---
+\needspace{5\baselineskip}
+\item{\cventry{Apr 2025-present}{Senior Identity Engineer, embedded at OVO Energy}{Sangyaa Consulting / Lognormal Analytics}{Remote (India), UK energy supplier}{}{\vspace{1pt}
+Apr 2025-Jan 2026 as independent contractor via Sangyaa Consulting; Jan 2026-present as employee of Lognormal Analytics (engineering services vendor to OVO).
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Designed and delivered a greenfield Okta deployment for approx. 8,400 users (8,500+ identities), consolidating Entra ID and Google Workspace into a single control plane with HR as the authoritative identity source.}
+    \item {Migrated business-critical apps to Okta SSO (Salesforce, Genesys, Cloudflare, Spotify Backstage) under dual-IdP coexistence with zero disruption; now running the on-premises Active Directory decommissioning programme.}
+    \item {Designed, built and operate Okta Genie, a production agentic AI assistant for identity operations on Google Chat and Slack (Cloud Run, Vertex AI Gemini, MCP tooling for Okta): approx. 54.8\% L1 ticket deflection, 70\% ticket-volume reduction within 30 days, approx. 48 requests per \pounds{}1.}
+    \item {Built keyless service-to-service auth (self-hosted static OIDC issuer plus GCP Workload Identity Federation), removing long-lived secrets from automation.}
+    \item {Implemented SCIM and joiner-mover-leaver automation with IGA controls that reclaim Salesforce licences automatically; set the MFA and access-governance baseline with ISO 27001:2022-aligned audit logging.}
+    \item {Ran a GitHub Enterprise access assessment (EMU plus Okta-as-IdP target state, controls mapped to NIST SP 800-53 and ISO 27001), presented to engineering leadership; \pounds{}50k+/year savings from stale-account removal and automation.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Tide ---
+\needspace{5\baselineskip}
+\item{\cventry{Jan 2022-Apr 2025}{Workplace Identity Lead}{Tide Platform Ltd}{Remote, UK fintech (regulated)}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Led workplace identity end to end, owning the Okta estate (approx. 2,500-3,000 identities, 1,000+ employees); led a 3-person IAM engineering team across Okta and Entra ID.}
+    \item {Delivered \pounds{}190k+/year savings from identity consolidation and automation, including approx. \$60k/year SaaS licence optimisation via Okta Workflows and self-service user management.}
+    \item {Managed authentication policies and OIDC apps as code in Terraform (version control, peer review, repeatable deployment); standardised OIDC/SAML integrations with PKCE and JWKS key rotation.}
+    \item {Built SCIM provisioning, automated joiner-mover-leaver and access-request workflows; strengthened MFA and conditional access; PowerShell automation saving approx. 24 person-hours/month.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- TCS: IAM Consultant ---
+\needspace{5\baselineskip}
+\item{\cventry{Oct 2019-Jan 2022}{IAM Consultant}{Tata Consultancy Services}{Gandhinagar, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Designed IAM solutions for enterprise clients (Okta, Azure AD / Entra ID; SailPoint design exposure): lifecycle, SSO/SAML/OIDC/OAuth, custom IdP and Application Proxy, PowerShell and Graph API automation.}
+    \item {Led an Okta-to-Azure AD migration of 300+ applications with zero business disruption: scoping, security-policy design, multi-stakeholder due diligence, weekly leadership reporting.}
+    \item {Led 6 engineers delivering Okta SSO for a Singapore-based retail client; pre-sales due diligence and IAM solution architecture; developed Okta management and sales best practices.}
 \end{itemize}}}
+
+\vspace{3pt}
+
+% --- TCS: IT Support Engineer (Sweden) ---
+\needspace{4\baselineskip}
+\item{\cventry{Apr 2017-Oct 2019}{IT Support Engineer}{Tata Consultancy Services}{\"Orebro County, Sweden (onsite)}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Customer-facing support across a 3,000+ endpoint estate, C-level/VIP users, direct vendor and supplier coordination.}
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- TCS: IT Specialist ---
+\needspace{4\baselineskip}
+\item{\cventry{Oct 2011-Apr 2017}{IT Specialist}{Tata Consultancy Services}{Gandhinagar, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {IT service management, change and release governance, software asset management with licence-cost savings, data-centre operations and energy efficiency; ISO/ITIL audits; mentored new engineers.}
+    \item {CII National Award for Excellence in Energy Management 2016 (team recognition, as Data Centre Engineer).}
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- RadixWeb (anchors the April 2011 start of the 15+ years count) ---
+\needspace{4\baselineskip}
+\item{\cventry{Apr 2011-Sep 2011}{Trainee Web Engineer (.NET)}{RadixWeb}{Ahmedabad, India}{}{C\#/.NET, ASP.NET and SQL development.}}
 
 \end{itemize}
 
 % ============================================================
-%     EDUCATION
+%     CERTIFICATIONS AND RECOGNITION
 % ============================================================
+% Base CV shows Okta Consultant, Developer, Workflows Specialty and SC-300.
+% Administrator, Professional, AZ-900 and MCT go in only when a posting asks.
+% Never present Workflows Specialty or SC-300 as active until the Sept 2026 renewals pass.
 
-\section{Education}
+\section{Certifications and Recognition}
 \vspace{1pt}
 \begin{itemize}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
-
+\item {\textbf{Okta}: Certified Consultant, Administrator and Professional (to Jan 2027), Certified Developer (to Dec 2027), Workflows Specialty (renewal Sept 2026); selected by Okta as a Subject Matter Expert to author questions for the Okta Certified Administrator hands-on configuration exam. \textbf{Microsoft}: SC-300 Identity and Access Administrator Associate (2021-2023; renewal Sept 2026), AZ-900 Azure Fundamentals (2021), Microsoft Certified Trainer 2022-2024. \textbf{Other}: ITIL Foundation (2015), Lean Six Sigma Green Belt (2015).}
+\item {\textbf{Open source and speaking}: \href{https://github.com/pm-bhatt/OktaScripts}{OktaScripts}, a PowerShell automation library for Okta administrators, peer-reviewed by Okta engineering; invited speaker at IIMA Ventures' inaugural \emph{Claude Code for Everyone: Ahmedabad} (3,000+ registrations for 100 seats).}
 \end{itemize}
 
 % ============================================================
@@ -147,28 +184,20 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
+\item {English (professional working proficiency), Hindi (full professional proficiency), Gujarati (native).}
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
+%     EDUCATION - omitted from CVs by preference (master profile standing rule 5).
+%     Uncomment only when a posting makes a degree a hard filter or the user asks.
 % ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
+% \section{Education}
+% \vspace{1pt}
+% \begin{itemize}
+% \item{\cventry{2008-2011}{B.E. (I.T.), Information Technology}{VVP Engineering College}{India}{}{}}
+% \vspace{3pt}
+% \item{\cventry{2005-2008}{Diploma (I.T.), Information Technology}{Sir Bhavsinhji Polytechnic Institute}{Bhavnagar, India}{}{}}
+% \end{itemize}
 
 % ============================================================
 %     REFERENCES

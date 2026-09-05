@@ -76,7 +76,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     TITLE NAME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\namesection{}{\Huge{[YOUR_NAME]}}{  \href{mailto:[YOUR_EMAIL]}{[YOUR_EMAIL]} | [YOUR_PHONE] |  \urlstyle{same}\href{[YOUR_LINKEDIN_URL]}{LinkedIn}
+\namesection{}{\Huge{Pratik Bhatt}}{  \href{mailto:bhattpratik@live.com}{bhattpratik@live.com} | +91 99790 87281 |  \urlstyle{same}\href{https://www.linkedin.com/in/bhattpratikm}{LinkedIn}
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -108,10 +108,20 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 % doubled break triggers "! LaTeX Error: There's no line here to end."
 \closing{Kind regards,}
 
-\signature{[YOUR_NAME]}
+\signature{Pratik Bhatt}
 \end{flushright}
 \end{document}
 ```
+
+## Candidate-Specific Notes (Pratik Bhatt)
+
+- **Closed world and evidence-only tone:** every claim traces to `01-candidate-profile.md`; no soft-skills adjectives without an artefact behind them (Okta Genie, OktaScripts, the Terraform-managed estate at Tide, the 300+ app migration at TCS).
+- **OVO wording is fixed:** "embedded at OVO Energy" via Sangyaa Consulting then Lognormal Analytics; never "at OVO" as an employee. Sangyaa is not a separate employer.
+- **Never the title "Director".** Sign as `Pratik Bhatt`.
+- **Sponsorship:** if the posting or portal asks about work authorisation, state plainly that a role outside India requires sponsorship; remote-from-India engagements need none. Do not raise it unprompted in the letter.
+- **Certifications:** never present Okta Workflows Specialty or SC-300 as active until the September 2026 renewals pass.
+- **Claude Code by name** whenever agentic coding or AI-assisted engineering comes up; the IIMA Ventures "Claude Code for Everyone" talk is a verified artefact.
+- **Metrics:** one employer per figure, from the ledger; state whether a percentage is the 54.8% L1 deflection or the 70% ticket-volume reduction.
 
 ## Key Commands Reference
 

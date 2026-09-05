@@ -4,7 +4,10 @@ framework_version: 1.0.0
 
 # Interview Preparation Guide
 
-<!-- SETUP: STAR examples are personalized by running /setup based on your actual experience -->
+<!-- Populated by /setup (Path A) on 2026-09-02 from documents/pratik-bhatt-profile-master.md.
+     Path A writes STAR *candidates* with the documented, employer-attributed result pre-filled;
+     the situation, task and action lines need Pratik's own account. Complete them before the
+     first interview and move finished ones up into "Ready-Made STAR Examples". -->
 
 ## STAR Format
 
@@ -14,44 +17,154 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+None completed yet. Each candidate below carries a documented result from the metrics ledger in `01-candidate-profile.md`; fill in S/T/A from memory and move the finished ones here. Aim for 4-6 covering different competencies.
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+## STAR Candidates (Complete Manually)
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Greenfield Okta deployment for approx. 8,400 users
+**Source:** Master profile - Senior Identity Engineer, embedded at OVO Energy
+**What happened:** Consolidated an estate split across Microsoft Entra ID and Google Workspace into a single Okta control plane with HR as the authoritative source, running dual-IdP coexistence throughout the migration with no service interruption.
+**Why it matters:** "Tell me about the most complex project you led", "How do you de-risk a migration", "Managing stakeholders across business-critical systems", "Greenfield versus brownfield".
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: approx. 8,400 users (8,500+ identities) on one control plane; Salesforce, Genesys, Cloudflare and Backstage cut over with zero disruption; £50k+/year savings (OVO figure).
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Okta Genie, production agentic AI for identity operations
+**Source:** Master profile - OVO Energy flagship project (launched 19 Mar 2026)
+**What happened:** Designed, built and operate a Google Chat and Slack assistant on Cloud Run and Vertex AI Gemini with MCP tooling for Okta, custom-bridging Google Chat to Okta because no native integration existed, with ISO 27001:2022-aligned audit logging and PII redaction.
+**Why it matters:** "Tell me about something you built from scratch", "How do you apply AI responsibly in security operations", "How do you measure impact", "Build versus buy".
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: approx. 54.8% L1 ticket deflection; 70% identity-ticket volume reduction within 30 days (different denominator, say which); approx. 48 requests per £1 running cost.
 
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+### Keyless service-to-service authentication
+**Source:** Master profile - OVO Energy
+**What happened:** Replaced long-lived secrets in automation with a self-hosted static OIDC issuer and GCP Workload Identity Federation (Okta Workflows to Cloud Run).
+**Why it matters:** "Describe a security design decision you made", "How do you approach zero trust for machines", "Secrets management", non-human identity roles.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: long-lived secrets removed from the automation path.
+
+### £190k+/year savings from identity consolidation at Tide
+**Source:** Master profile - Workplace Identity Lead, Tide Platform Ltd
+**What happened:** Consolidated and automated workplace identity for a regulated UK fintech, including approx. $60k/year SaaS licence optimisation through Okta Workflows and self-service user management.
+**Why it matters:** "Give an example of business impact", "How do you build a business case", "Licence and cost optimisation", IGA roles.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: £190k+/year total savings, of which approx. $60k/year from licence optimisation (nested, never added).
+
+### Identity as code in Terraform at Tide
+**Source:** Master profile - Tide Platform Ltd
+**What happened:** Moved authentication policies and OIDC application configuration into Terraform with version control, peer review and repeatable deployment; standardised OIDC/SAML integrations with PKCE and JWKS key rotation.
+**Why it matters:** "How do you manage change safely", "Infrastructure as code for identity", "How do you avoid configuration drift".
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: policies and apps under version control with peer review; PowerShell automation saving approx. 24 person-hours/month alongside it.
+
+### Okta-to-Azure AD migration of 300+ applications
+**Source:** Master profile - IAM Consultant, Tata Consultancy Services
+**What happened:** Led scoping, security-policy design, multi-stakeholder due diligence and weekly leadership reporting for a 300+ application migration.
+**Why it matters:** "Zero-disruption migration", "Reporting to leadership", "Working with many stakeholders", migrations in the opposite direction from OVO (shows both directions).
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: 300+ applications migrated with zero business disruption.
+
+### Leading IAM teams (3 at Tide, 6 at TCS)
+**Source:** Master profile - Tide Platform Ltd and Tata Consultancy Services
+**What happened:** Led a 3-person IAM engineering team across Okta and Entra ID at Tide, and a team of 6 engineers delivering Okta SSO for a Singapore-based retail client at TCS.
+**Why it matters:** "Tell me about leading a team", "Delegation", "Delivering through others", "Mentoring".
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: teams of 3 and 6 engineers; Okta SSO delivered for the Singapore client.
+
+### GitHub Enterprise access-management assessment
+**Source:** Master profile - OVO Energy
+**What happened:** Analysed repository ownership and shadow authorisation, defined an EMU plus Okta-as-IdP target state, mapped controls to NIST SP 800-53 and ISO 27001, and presented to engineering leadership.
+**Why it matters:** "Presenting to leadership", "Security assessment methodology", "Mapping controls to frameworks", governance roles.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: target state and control mapping accepted for presentation to engineering leadership.
+
+### Selected by Okta as exam Subject Matter Expert
+**Source:** Master profile - Recognition
+**What happened:** Selected by Okta to author questions for the Okta Certified Administrator hands-on configuration exam.
+**Why it matters:** "How do you stay current", "What makes you an expert", "Community contribution" (pair with the OktaScripts library, peer-reviewed by Okta engineering).
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: exam questions authored for Okta; five Okta certifications held.
+
+### Speaking at IIMA Ventures' "Claude Code for Everyone: Ahmedabad"
+**Source:** Master profile - Recognition
+**What happened:** Invited speaker at the inaugural event, which drew 3,000+ registrations for 100 seats.
+**Why it matters:** "Communication skills", "Teaching others", "AI tooling in practice" (name Claude Code explicitly), community and advocacy roles.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: talk delivered; 3,000+ registrations for 100 seats.
+
+### Onsite enterprise support in Sweden
+**Source:** Master profile - IT Support Engineer, Tata Consultancy Services (Örebro County)
+**What happened:** Customer-facing support across a 3,000+ endpoint estate, supporting C-level and VIP users and coordinating directly with vendors and suppliers.
+**Why it matters:** "Working under pressure with senior stakeholders", "Working abroad and cross-culturally", questions about the Sweden-remote preference.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: 3,000+ endpoint estate supported onsite for two and a half years.
 
 ## Common Tough Questions
 
-### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+### "Why are you looking to move on from your current engagement?"
+> Pratik's reason (2026-09-02): OVO has been acquired by E.ON, the merger is about to start, and as of today there is no visibility on what the identity engineering role becomes after integration. Suggested framing, honest and forward-looking, no negativity about OVO, Lognormal Analytics or Sangyaa:
+> "I am embedded at OVO Energy through Lognormal Analytics. The greenfield Okta platform and the Okta Genie assistant are in production and the Active Directory decommissioning programme is under way. OVO has now been acquired by E.ON and the integration is starting; nobody yet knows what the identity function looks like on the other side of it, and I would rather choose my next architecture problem deliberately than wait to find out. That is why I am talking to you now."
+> Update the AD decommissioning status to its real state at interview time. Never put the acquisition on a CV or cover letter.
+
+### "What are you looking for in your next role?"
+> Stated 2026-09-02: architecting IAM or IAM + AI solutions, in a build-fast-fail-fast environment where thinking differently is welcomed and engineers get autonomy. Team lead or individual contributor both work. Not looking for generic support roles, and pure US shifts only make sense at very high pay. Tie the answer to the specific role's architecture problem, and ask about leadership style and autonomy before accepting (see the culture questions below).
 
 ### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+> Bridge from the honest gaps list in `01-candidate-profile.md`; never claim hands-on where there is none:
+> - **Auth0:** no hands-on, but OAuth 2.0, OIDC, SAML 2.0 and SCIM 2.0 at implementation depth on Okta and Entra ID, plus Okta Certified Developer.
+> - **SailPoint or another IGA product:** design exposure at TCS; IGA delivery in production on Okta (JML automation, automatic licence reclamation, access reviews with audit evidence).
+> - **PAM (CyberArk):** no dedicated PAM tool; JIT privileged access and zero-trust JIT patterns investigated at OVO.
+> - **Policy engines (OPA, Cedar, OpenFGA):** RBAC, ABAC and SoD designed and enforced on Okta and Entra ID; no production policy-engine deployment.
+> - **Pre-sales:** no quota; pre-sales due diligence and IAM solution architecture at TCS, delivery-side.
+> - **Executive ownership:** leadership presentations and weekly leadership reporting; CISO or board ownership is the next step.
+> - **A degree requirement:** the CV omits education by preference; B.E. (I.T.), VVP Engineering College, 2008-2011, is available for any form.
+
+### "Do you need visa sponsorship?"
+> Plainly: work authorisation is for India; any onsite or employed role outside India requires sponsorship. Remote engagements from India, including through an intermediary, need none.
+
+### "Is your Okta Workflows certification current?" / "Is SC-300 current?"
+> Workflows Specialty expired 20 Aug 2026 with the renewal exam scheduled for September 2026; SC-300 expired Aug 2023, renewal also September 2026. Never present either as active. Four other Okta certifications (Professional, Administrator, Consultant, Developer) are active.
+
+### "Were you an OVO employee?"
+> Use the fixed wording: Senior Identity Engineer, embedded at OVO Energy; Apr 2025 to Jan 2026 as independent contractor via Sangyaa Consulting, Jan 2026 to present as employee of Lognormal Analytics, an engineering services vendor to OVO.
 
 ### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
+> [PREPARE YOUR ANSWER - aligned with the career goals in `04-job-evaluation.md`: architecture-level ownership of an identity platform, and agentic AI for identity operations as a recognised specialism.]
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy; not recorded in the master profile.]
 
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.
@@ -62,21 +175,23 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 - "What does a typical week look like in this role?"
 - "What would success look like in the first 6 months?"
 - "What's the biggest challenge the team is facing right now?"
+- "Which identity platform decisions are already made, and which are still open?"
 
 ### About the Team
 - "How big is the team, and how do you divide work?"
 - "What does the development/project lifecycle look like, from idea to production?"
 - "How do you onboard new team members?"
+- "How does the identity team work with security, IT and platform engineering?"
 
 ### About Tech & Growth
-- "What's your current tech stack for [relevant area]?"
+- "What's your current tech stack for identity, and is any of it managed as code?"
 - "Is there room to grow into more architectural or strategic decisions?"
-- "How does the team stay current with new tools and methods?"
+- "How does the team stay current with new tools and methods, including AI-assisted engineering?"
 
 ### About Culture (use these to prevent disappointment)
 - "How would you describe the team culture?"
 - "What does professional development look like here?"
-- "Is there flexibility for remote/hybrid work?"
+- "Is there flexibility for remote work across timezones, and how do distributed engineers stay included?"
 - "What's the balance between development/new projects and maintenance work?"
 - "How would you describe the leadership style in this team?"
 - "What do people who thrive here have in common?"
