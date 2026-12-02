@@ -92,12 +92,14 @@ When you port a fix, port it to the fork's actual contract — do not copy upstr
 
 Run all of it. Report results honestly, including anything that fails.
 
+> **Windows:** run these tools as `python`, not `python3`. A python.org install ships no `python3`, so that name reaches the Microsoft Store alias, which either exits 49 with no output (#669) or starts a separate Store Python without the packages `pip` installed (such as pypdf). `.claude/settings.json` allows both spellings.
+
 ```bash
-for t in getmanfred-search infojobs-search joppy-search tecnoempleo-search linkedin-search freehire-search; do
-  (cd .agents/skills/$t/cli && bun install --silent && bun run typecheck && bun test)
+for cli in .agents/skills/*-search/cli; do
+  (cd "$cli" && bun install --silent && bun run typecheck && bun test)
 done
-python tools/security_guards.py
-python -m unittest discover -s tests -t .
+python3 tools/security_guards.py
+python3 -m unittest discover -s tests -t .
 ```
 
 Then a **live sentinel probe** per portal — the offline suite cannot tell you a portal's markup changed:

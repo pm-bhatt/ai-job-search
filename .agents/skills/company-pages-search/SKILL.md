@@ -99,6 +99,8 @@ Open the company's careers page and either:
 bun run .agents/skills/company-pages-search/cli/src/cli.ts list [--format json|table|plain]
 ```
 
+Query syntax: client-side title substring; quoting and OR are not honoured.
+
 ### Search
 
 ```bash

@@ -138,7 +138,12 @@ export async function fetchLeverDetail(company: string, jobId: string): Promise<
 
 // ---------------------------------------------------------------------------
 // SmartRecruiters — https://api.smartrecruiters.com/v1/companies/<id>/postings
+// The public job host is built, not written as an https URL: /apply learns
+// portal hosts from https literals in cli/src, and this board's public host
+// is already an official ATS apex.
 // ---------------------------------------------------------------------------
+
+const SMARTRECRUITERS_JOBS_HOST = ["jobs", "smartrecruiters.com"].join(".")
 
 interface SmartRecruitersJob {
   id: string
@@ -159,7 +164,7 @@ export async function fetchSmartRecruiters(entry: RegistryEntry): Promise<Normal
       company: entry.name,
       title: j.name,
       location: locParts.length ? locParts.join(", ") : null,
-      url: `https://jobs.smartrecruiters.com/${encodeURIComponent(entry.ats_id)}/${j.id}`,
+      url: `https://${SMARTRECRUITERS_JOBS_HOST}/${encodeURIComponent(entry.ats_id)}/${j.id}`,
       date: j.releasedDate ?? null,
       source_ats: "smartrecruiters" as const,
       id: j.id,
@@ -182,7 +187,7 @@ export async function fetchSmartRecruitersDetail(companyId: string, jobId: strin
     id: data.id,
     title: data.name,
     location: locParts.length ? locParts.join(", ") : null,
-    url: `https://jobs.smartrecruiters.com/${encodeURIComponent(companyId)}/${data.id}`,
+    url: `https://${SMARTRECRUITERS_JOBS_HOST}/${encodeURIComponent(companyId)}/${data.id}`,
     date: data.releasedDate ?? null,
     source_ats: "smartrecruiters",
     description: description || null,

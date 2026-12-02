@@ -42,6 +42,14 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Status:** Employed and actively moving on. Senior Identity Engineer embedded at OVO Energy as an employee of Lognormal Analytics (fixed wording above); OVO has been acquired by E.ON, the merger is starting, and there is no visibility on the role's future (interview answer only, never on a CV). Open to full-time, contract and fractional engagements: remote from India on UK/EU/Middle East hours (US hours only for very high pay), or sponsored relocation.
 - **LinkedIn headline:** "Identity & Access Management (IAM) Architect — Okta & Microsoft Entra ID | 15+ yrs | Greenfield Okta, AD decommissioning & IGA | Building production agentic AI for identity ops (Vertex AI, Gemini, MCP) | Okta SME"
 
+### Work authorization
+<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
+"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
+Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
+for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
+Gate in 04-job-evaluation.md; /setup asks. -->
+- **Work authorization:** India: citizen, no sponsorship needed; United Kingdom: requires sponsorship; United States: requires sponsorship
+
 ### Education
 Omitted from CVs by preference; application forms only.
 - **B.E. (I.T.), Information Technology** (2008-2011) - VVP Engineering College, India
@@ -132,7 +140,7 @@ Stated 2026-09-05: fintech, finance and banking; manufacturing; IT product compa
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
 - `.claude/skills/` - AI skill definitions for the application workflow
-- `.agents/skills/` - Job search CLI tools
+- `.agents/skills/` - Job portal CLIs for this fork (India, remote and global boards). Upstream ships none; more are copied from community-portals
 
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
@@ -168,6 +176,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] No LaTeX syntax errors (balanced braces, correct commands)
 - [ ] No spelling or grammar errors
 - [ ] Agentic coding / AI tooling references mention **Claude Code** by name
+- [ ] Echo traps checked per `10-echo-traps.md`: no posting voice words or 5+ word phrases copied from the posting or the company's own pages left unflagged
 - [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
 - [ ] Cover letter fits approximately one page
 - [ ] CV section headings (`\section{...}`) and the References boilerplate line match the CV's language, not left as the English template defaults (see `05-cv-templates.md`)
@@ -178,11 +187,11 @@ Both documents MUST be compiled and visually inspected via the Read tool on the 
 - [ ] **CV is exactly 2 pages** - not 1, not 3
 - [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this, and `\enlargethispage{2-3\baselineskip}` to rescue a trailing section that just barely spills
 - [ ] **Cover letter is exactly 1 page** - signature block must fit with the body, never overflow
-- [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
+- [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/, BoldFont = Raleway-Bold]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
 
 ### ATS & keyword verification (CV)
-ATS parsers read the PDF's embedded text layer, not the rendered page. Extract it with `python tools/verify_pdf.py cv/main_<company>_<role>.pdf --dump-text cv/main_<company>_<role>.txt` (pypdf, then `pdftotext -layout -enc UTF-8`) and verify what a parser sees. If both extractors are missing, skip the parseability items with a warning and check keyword coverage from the visual PDF read instead.
+ATS parsers read the PDF's embedded text layer, not the rendered page. Extract it with `python3 tools/verify_pdf.py cv/main_<company>_<role>.pdf --dump-text cv/main_<company>_<role>.txt` (pypdf, then `pdftotext -layout -enc UTF-8`) and verify what a parser sees. If both extractors are missing, skip the parseability items with a warning and check keyword coverage from the visual PDF read instead.
 - [ ] CV text layer extracts cleanly - no `(cid:*)` markers, `�` replacement characters, or text visible in the PDF but absent from the extraction
-- [ ] Email and phone appear as **literal text** in the extraction (icon-glyph noise like `MOBILE-ALT`/`Envelope` is harmless, but a contact detail carried only by an icon or hyperlink is invisible to ATS)
+- [ ] Email, phone, and the LinkedIn and GitHub URLs where the CV lists them, appear as **literal text** in the extraction (icon-glyph noise like `MOBILE-ALT`/`Envelope` is harmless, but a contact detail carried only by an icon or hyperlink is invisible to ATS)
 - [ ] Reading order of the extracted text matches the visual order (single-column stock template is safe; multi-column custom templates are where this breaks)
-- [ ] Posting keywords covered or honestly absent - synonym-only matches tightened to the posting's exact term where truthfully applicable, keywords the profile genuinely supports added to experience bullets, genuine gaps left visible and **never stuffed**
+- [ ] Posting keywords covered or honestly absent - synonym-only matches tightened to the posting's exact term where truthfully applicable (hard keywords only, per `10-echo-traps.md`), keywords the profile genuinely supports added to experience bullets, genuine gaps left visible and **never stuffed**

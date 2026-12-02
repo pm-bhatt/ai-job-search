@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.1
+framework_version: 1.2.0
 ---
 
 # Candidate Profile
@@ -44,6 +44,14 @@ framework_version: 1.1.1
 - **Constraints:** Remote from India serving UK/EU is the ideal (US only on the hours and pay conditions above). Relocation or onsite outside India requires sponsorship; Sweden-remote and intermediary-based engagements are of interest. Onsite or relocation anywhere: can be onsite for an initial 2-3 months, then needs full remote (stated 2026-09-05). Travel up to 10% per month. No daily-commute constraint recorded. No generic support roles.
 - **LinkedIn headline (verbatim, 2026-09):** Identity & Access Management (IAM) Architect — Okta & Microsoft Entra ID | 15+ yrs | Greenfield Okta, AD decommissioning & IGA | Building production agentic AI for identity ops (Vertex AI, Gemini, MCP) | Okta SME
 - **CV language:** English
+
+### Work authorization
+<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
+"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
+Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
+for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
+Gate in 04-job-evaluation.md; /setup asks. -->
+- **Work authorization:** India: citizen, no sponsorship needed; United Kingdom: requires sponsorship; United States: requires sponsorship
 
 ### Languages
 

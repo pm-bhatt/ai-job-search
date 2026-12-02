@@ -6,7 +6,7 @@
 
 ## Installed portal CLIs (primary for `/scrape`)
 
-`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; the India and remote boards below and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
+`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. This fork already has India, remote and global CLIs installed, including `linkedin-search` and `freehire-search`. Upstream no longer ships those CLIs: new boards are copied from [community-portals](https://github.com/ai-job-search-dev/community-portals) or built with `/add-portal`. You do **not** need a matching `site:` line below for those CLIs to run.
 
 The `site:` query templates in this file are the **WebSearch fallback**, for portals without a CLI, company career pages, or when a CLI fails.
 
@@ -18,7 +18,7 @@ The `site:` query templates in this file are the **WebSearch fallback**, for por
 - Remote boards: `remoteok-search`, `weworkremotely-search`, `himalayas-search`, `otta-search`
 - Startup board: `ycombinator-search`
 
-**Disabled:** `apna-search` and `foundit-search` (marked broken 2026-08-17; blue-collar and detail-only boards respectively), `aijobs-search` (marked broken 2026-09-05: aijobs.net redirects to foorilla.com and the parser returns nothing), and the four Danish demo portals (`jobindex`, `jobnet`, `jobbank`, `jobdanmark`), which stay `enabled: false` because this profile does not target Denmark.
+**Disabled:** `apna-search` and `foundit-search` (marked broken 2026-08-17; blue-collar and detail-only boards respectively), `aijobs-search` (marked broken 2026-09-05: aijobs.net redirects to foorilla.com and the parser returns nothing), The four Danish demo portals are not installed: upstream moved them to community-portals, and this profile does not target Denmark.
 
 **Language scope:** queries are English-only by design. Identity-engineering postings in India, the UK, the EU and the US are written in English; Hindi and Gujarati stay declared in the CLAUDE.md Languages table for the Language Gate but generate no query variants. A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded. See `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule.
 
@@ -44,7 +44,9 @@ Secondary (WebSearch fallback, no CLI):
 
 Queries are grouped by priority. Combine each query with location terms (`Remote`, `India`, `United Kingdom`, `Europe`, `Ahmedabad`) where the site supports it; for CLIs, translate the quoted terms into the portal's own flags.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets, so each category is named after the function and lists several plausible titles as query variants.
+Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
+
+**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
 ### Priority 1: Identity engineering and architecture (workforce identity platforms: Okta, Entra ID)
 
@@ -53,6 +55,16 @@ Function: designing, building and operating enterprise workforce identity; green
 Titles: Senior Identity Engineer, Principal Identity Engineer, Staff Identity Engineer, IAM Engineer, Senior IAM Engineer, IAM Architect, Identity Architect, Identity and Access Management Architect, Okta Engineer, Okta Architect, Workforce Identity Engineer, Identity Platform Engineer.
 
 Keywords: Okta, Entra ID, Azure AD, SCIM, OIDC, SAML, Terraform, Okta Workflows, Active Directory decommissioning.
+
+#### Plain terms (portal CLIs)
+
+```
+[YOUR_PRIMARY_JOB_TITLE_1]
+[YOUR_PRIMARY_JOB_TITLE_2]
+[YOUR_KEY_SKILL]
+```
+
+#### WebSearch-only (`site:` fallback)
 
 ```
 "Senior Identity Engineer" Okta Remote
@@ -70,6 +82,15 @@ site:naukri.com "Okta" "identity engineer"
 
 Target-domain variants (stated 2026-09-05: fintech, finance and banking; manufacturing; IT product companies):
 
+#### Plain terms (portal CLIs)
+
+```
+[YOUR_DOMAIN_KEYWORD_1]
+[YOUR_DOMAIN_KEYWORD_2]
+```
+
+#### WebSearch-only (`site:` fallback)
+
 ```
 "IAM Architect" fintech OR bank OR banking Remote
 "Identity Engineer" Okta fintech United Kingdom
@@ -86,6 +107,15 @@ Function: consulting delivery and governance on identity platforms; JML automati
 Titles: Okta Consultant, Senior Okta Consultant, IAM Consultant, Identity Consultant, IGA Engineer, Identity Governance Engineer, Identity Lifecycle Engineer, IAM Specialist, Senior Okta Administrator, Okta Subject Matter Expert.
 
 Keywords: Okta, IGA, identity governance, joiner mover leaver, SCIM, access reviews, licence optimisation, Okta Workflows.
+
+#### Plain terms (portal CLIs)
+
+```
+[YOUR_ADJACENT_TITLE_1]
+[YOUR_ADJACENT_TITLE_2]
+```
+
+#### WebSearch-only (`site:` fallback)
 
 ```
 "Okta Consultant" Remote
@@ -107,6 +137,15 @@ Function: building agentic AI and workload-identity systems for security and ide
 Titles: Non-Human Identity Engineer, Machine Identity Engineer, Workload Identity Engineer, Identity Security Engineer, AI Security Engineer, Forward Deployed Engineer (identity or security), Agentic AI Engineer (security), Solutions Architect (identity and AI), AI Engineer (IT operations).
 
 Keywords: non-human identity, workload identity, machine identity, agentic AI, MCP, Vertex AI, Gemini, LLM, identity security, zero trust.
+
+#### Plain terms (portal CLIs)
+
+```
+[YOUR_KEY_SKILL] developer
+technical consultant
+```
+
+#### WebSearch-only (`site:` fallback)
 
 ```
 "non-human identity" engineer Remote
@@ -166,7 +205,7 @@ Your working languages and levels are in CLAUDE.md's Languages table (English, H
 
 ## Date Filter
 
-Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".
+Only include jobs posted within the last 14 days, matching `/scrape` Step 1b.3: use a supported recency filter or filter the returned publication dates client-side. A future application deadline does not bypass this discovery window; `/rank` handles deadline expiry and urgency separately after discovery. If a posting date cannot be determined, include it but flag as "date unknown".
 
 ## Adapting Queries
 

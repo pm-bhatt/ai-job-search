@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url"
 
 // Honest identification is the default on every request. This CLI says what it
 // is and where it comes from, exactly like the other portal CLIs in this repo.
-export const UA = "company-pages-search-skill/1.0 (+https://github.com/MadsLorentzen/ai-job-search)"
+export const UA = "company-pages-search-skill/1.0 (ai-job-search-dev/ai-job-search)"
 
 // The browser-shaped request below is NOT the default. It runs only after
 // tools/robots_check.py has confirmed the site's published policy permits the
